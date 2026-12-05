@@ -1,0 +1,319 @@
+{
+ "meeting": "16083148",
+ "date": "2026-12-03",
+ "time": "19:00",
+ "league": "Bezirksklasse Herren Nordost 1",
+ "team": "III",
+ "teamTitle": "3. Mannschaft",
+ "home": "Schwaaner SV",
+ "away": "Güstrower SC III",
+ "score": "10:7",
+ "gscIsHome": false,
+ "url": "https://ttvmv.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/groupMeetingReport?meeting=16083148&championship=Bezirk+Nordost+26%2F27&group=521754",
+ "games": [
+  {
+   "pos": "D1-D1",
+   "home": [
+    "Eugen Boden",
+    "Daniel Strandt"
+   ],
+   "away": [
+    "Maik Bildhauer",
+    "Hans-Jürgen Drögmöller"
+   ],
+   "sets": [
+    "11:8",
+    "7:11",
+    "8:11",
+    "8:11"
+   ],
+   "setsTotal": "1:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "D2-D2",
+   "home": [
+    "Stefanie Gremmer",
+    "Marko Walm"
+   ],
+   "away": [
+    "Klaus-Peter Lau",
+    "Stefan Ruß"
+   ],
+   "sets": [
+    "13:15",
+    "11:7",
+    "11:4",
+    "11:7"
+   ],
+   "setsTotal": "3:1",
+   "point": "1:0"
+  },
+  {
+   "pos": "1-2",
+   "home": [
+    "Eugen Boden"
+   ],
+   "away": [
+    "Hans-Jürgen Drögmöller"
+   ],
+   "sets": [
+    "11:3",
+    "5:11",
+    "11:8",
+    "11:5"
+   ],
+   "setsTotal": "3:1",
+   "point": "1:0"
+  },
+  {
+   "pos": "2-1",
+   "home": [
+    "Stefanie Gremmer"
+   ],
+   "away": [
+    "Maik Bildhauer"
+   ],
+   "sets": [
+    "11:6",
+    "11:6",
+    "11:9"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "3-4",
+   "home": [
+    "Marko Walm"
+   ],
+   "away": [
+    "Stefan Ruß"
+   ],
+   "sets": [
+    "9:11",
+    "12:10",
+    "9:11",
+    "11:9",
+    "9:11"
+   ],
+   "setsTotal": "2:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "4-3",
+   "home": [
+    "Daniel Strandt"
+   ],
+   "away": [
+    "Klaus-Peter Lau"
+   ],
+   "sets": [
+    "9:11",
+    "11:13",
+    "3:11"
+   ],
+   "setsTotal": "0:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "1-1",
+   "home": [
+    "Eugen Boden"
+   ],
+   "away": [
+    "Maik Bildhauer"
+   ],
+   "sets": [
+    "11:8",
+    "11:5",
+    "6:11",
+    "11:8"
+   ],
+   "setsTotal": "3:1",
+   "point": "1:0"
+  },
+  {
+   "pos": "2-2",
+   "home": [
+    "Stefanie Gremmer"
+   ],
+   "away": [
+    "Hans-Jürgen Drögmöller"
+   ],
+   "sets": [
+    "11:8",
+    "11:8",
+    "11:8"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "3-3",
+   "home": [
+    "Marko Walm"
+   ],
+   "away": [
+    "Klaus-Peter Lau"
+   ],
+   "sets": [
+    "10:12",
+    "11:3",
+    "7:11",
+    "11:9",
+    "8:11"
+   ],
+   "setsTotal": "2:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "4-4",
+   "home": [
+    "Daniel Strandt"
+   ],
+   "away": [
+    "Stefan Ruß"
+   ],
+   "sets": [
+    "8:11",
+    "11:9",
+    "6:11",
+    "6:11"
+   ],
+   "setsTotal": "1:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "3-1",
+   "home": [
+    "Marko Walm"
+   ],
+   "away": [
+    "Maik Bildhauer"
+   ],
+   "sets": [
+    "14:16",
+    "11:3",
+    "11:9",
+    "11:9"
+   ],
+   "setsTotal": "3:1",
+   "point": "1:0"
+  },
+  {
+   "pos": "1-3",
+   "home": [
+    "Eugen Boden"
+   ],
+   "away": [
+    "Klaus-Peter Lau"
+   ],
+   "sets": [
+    "11:5",
+    "11:6",
+    "11:7"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "2-4",
+   "home": [
+    "Stefanie Gremmer"
+   ],
+   "away": [
+    "Stefan Ruß"
+   ],
+   "sets": [
+    "11:7",
+    "11:9",
+    "11:6"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "4-2",
+   "home": [
+    "Daniel Strandt"
+   ],
+   "away": [
+    "Hans-Jürgen Drögmöller"
+   ],
+   "sets": [
+    "8:11",
+    "13:15",
+    "1:11"
+   ],
+   "setsTotal": "0:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "1-4",
+   "home": [
+    "Eugen Boden"
+   ],
+   "away": [
+    "Stefan Ruß"
+   ],
+   "sets": [
+    "11:8",
+    "3:11",
+    "11:7",
+    "11:6"
+   ],
+   "setsTotal": "3:1",
+   "point": "1:0"
+  },
+  {
+   "pos": "4-1",
+   "home": [
+    "Daniel Strandt"
+   ],
+   "away": [
+    "Maik Bildhauer"
+   ],
+   "sets": [
+    "3:11",
+    "11:7",
+    "8:11",
+    "8:11"
+   ],
+   "setsTotal": "1:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "2-3",
+   "home": [
+    "Stefanie Gremmer"
+   ],
+   "away": [
+    "Klaus-Peter Lau"
+   ],
+   "sets": [
+    "11:3",
+    "11:2",
+    "11:4"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "3-2",
+   "home": [
+    "Marko Walm"
+   ],
+   "away": [
+    "Hans-Jürgen Drögmöller"
+   ],
+   "sets": [],
+   "setsTotal": null,
+   "point": null
+  }
+ ],
+ "start": "19:00",
+ "end": "22:00",
+ "spectators": "2",
+ "notes": "Spielbericht durch Spielleiter genehmigt. "
+}
