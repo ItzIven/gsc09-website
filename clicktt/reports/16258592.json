@@ -1,0 +1,190 @@
+{
+ "meeting": "16258592",
+ "date": "2026-12-04",
+ "time": "17:00",
+ "league": "Landesliga Jungen 19 West",
+ "team": "U19",
+ "teamTitle": "Nachwuchs U19",
+ "home": "Post SV Wismar",
+ "away": "Güstrower SC",
+ "score": "5:5",
+ "gscIsHome": false,
+ "url": "https://ttvmv.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/groupMeetingReport?meeting=16258592&championship=TTVMV+26%2F27&group=521737",
+ "games": [
+  {
+   "pos": "D1-D1",
+   "home": [
+    "Lukas Waligora",
+    "Emily Waligora"
+   ],
+   "away": [
+    "Eddie Preuß",
+    "Til Burmeister"
+   ],
+   "sets": [
+    "8:11",
+    "7:11",
+    "7:11"
+   ],
+   "setsTotal": "0:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "D2-D2",
+   "home": [
+    "Timo Waligora",
+    "Karl Willi Becker"
+   ],
+   "away": [
+    "Isabell Mokosch",
+    "Emilia Hackbarth"
+   ],
+   "sets": [
+    "11:7",
+    "12:10",
+    "11:6"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "1-2",
+   "home": [
+    "Lukas Waligora"
+   ],
+   "away": [
+    "Isabell Mokosch"
+   ],
+   "sets": [
+    "11:9",
+    "9:11",
+    "9:11",
+    "12:10",
+    "11:5"
+   ],
+   "setsTotal": "3:2",
+   "point": "1:0"
+  },
+  {
+   "pos": "2-1",
+   "home": [
+    "Timo Waligora"
+   ],
+   "away": [
+    "Eddie Preuß"
+   ],
+   "sets": [
+    "8:11",
+    "11:6",
+    "8:11",
+    "2:11"
+   ],
+   "setsTotal": "1:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "3-4",
+   "home": [
+    "Emily Waligora"
+   ],
+   "away": [
+    "Emilia Hackbarth"
+   ],
+   "sets": [
+    "11:6",
+    "6:11",
+    "11:5",
+    "11:8"
+   ],
+   "setsTotal": "3:1",
+   "point": "1:0"
+  },
+  {
+   "pos": "4-3",
+   "home": [
+    "Karl Willi Becker"
+   ],
+   "away": [
+    "Til Burmeister"
+   ],
+   "sets": [
+    "3:11",
+    "8:11",
+    "11:9",
+    "8:11"
+   ],
+   "setsTotal": "1:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "1-1",
+   "home": [
+    "Lukas Waligora"
+   ],
+   "away": [
+    "Eddie Preuß"
+   ],
+   "sets": [
+    "6:11",
+    "11:4",
+    "11:6",
+    "9:11",
+    "8:11"
+   ],
+   "setsTotal": "2:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "2-2",
+   "home": [
+    "Timo Waligora"
+   ],
+   "away": [
+    "Isabell Mokosch"
+   ],
+   "sets": [
+    "11:6",
+    "11:5",
+    "11:8"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "3-3",
+   "home": [
+    "Emily Waligora"
+   ],
+   "away": [
+    "Til Burmeister"
+   ],
+   "sets": [
+    "9:11",
+    "3:11",
+    "6:11"
+   ],
+   "setsTotal": "0:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "4-4",
+   "home": [
+    "Karl Willi Becker"
+   ],
+   "away": [
+    "Emilia Hackbarth"
+   ],
+   "sets": [
+    "11:6",
+    "11:7",
+    "11:2"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  }
+ ],
+ "start": "17:00",
+ "end": "19:00",
+ "spectators": null,
+ "notes": null
+}
