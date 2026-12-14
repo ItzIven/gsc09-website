@@ -1,0 +1,291 @@
+{
+ "meeting": "16226453",
+ "date": "2026-12-11",
+ "time": "19:00",
+ "league": "Kreisliga Herren Rostock Land",
+ "team": "IV",
+ "teamTitle": "4. Mannschaft",
+ "home": "KSG Lalendorf/Wattmannshagen II",
+ "away": "Güstrower SC IV",
+ "score": "10:1",
+ "gscIsHome": false,
+ "url": "https://ttvmv.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/groupMeetingReport?meeting=16226453&championship=Rostock+Land+26%2F27&group=521739",
+ "games": [
+  {
+   "pos": "D1-D1",
+   "home": [
+    "Hartwig Hoppe",
+    "Volker Wellnitz"
+   ],
+   "away": [
+    "Detlef Kahl",
+    "Tim Blaffert"
+   ],
+   "sets": [
+    "11:9",
+    "12:10",
+    "11:8"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "D2-D2",
+   "home": [
+    "Uwe Wellnitz",
+    "Olaf Groneick"
+   ],
+   "away": [
+    "Isabell Mokosch",
+    "Til Burmeister"
+   ],
+   "sets": [
+    "11:4",
+    "11:3",
+    "11:8"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "1-2",
+   "home": [
+    "Hartwig Hoppe"
+   ],
+   "away": [
+    "Tim Blaffert"
+   ],
+   "sets": [
+    "11:4",
+    "9:11",
+    "7:11",
+    "12:10",
+    "11:5"
+   ],
+   "setsTotal": "3:2",
+   "point": "1:0"
+  },
+  {
+   "pos": "2-1",
+   "home": [
+    "Uwe Wellnitz"
+   ],
+   "away": [
+    "Detlef Kahl"
+   ],
+   "sets": [
+    "11:8",
+    "8:11",
+    "11:6",
+    "6:11",
+    "15:13"
+   ],
+   "setsTotal": "3:2",
+   "point": "1:0"
+  },
+  {
+   "pos": "3-4",
+   "home": [
+    "Volker Wellnitz"
+   ],
+   "away": [
+    "Til Burmeister"
+   ],
+   "sets": [
+    "11:7",
+    "12:10",
+    "11:5"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "4-3",
+   "home": [
+    "Harry Jürß"
+   ],
+   "away": [
+    "Isabell Mokosch"
+   ],
+   "sets": [
+    "11:7",
+    "11:7",
+    "11:8"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "1-1",
+   "home": [
+    "Hartwig Hoppe"
+   ],
+   "away": [
+    "Detlef Kahl"
+   ],
+   "sets": [
+    "11:7",
+    "8:11",
+    "11:8",
+    "7:11",
+    "7:11"
+   ],
+   "setsTotal": "2:3",
+   "point": "0:1"
+  },
+  {
+   "pos": "2-2",
+   "home": [
+    "Uwe Wellnitz"
+   ],
+   "away": [
+    "Tim Blaffert"
+   ],
+   "sets": [
+    "11:9",
+    "11:3",
+    "11:3"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "3-3",
+   "home": [
+    "Volker Wellnitz"
+   ],
+   "away": [
+    "Isabell Mokosch"
+   ],
+   "sets": [
+    "11:7",
+    "11:4",
+    "11:8"
+   ],
+   "setsTotal": "3:0",
+   "point": "1:0"
+  },
+  {
+   "pos": "4-4",
+   "home": [
+    "Harry Jürß"
+   ],
+   "away": [
+    "Til Burmeister"
+   ],
+   "sets": [
+    "11:6",
+    "11:13",
+    "11:9",
+    "12:10"
+   ],
+   "setsTotal": "3:1",
+   "point": "1:0"
+  },
+  {
+   "pos": "3-1",
+   "home": [
+    "Volker Wellnitz"
+   ],
+   "away": [
+    "Detlef Kahl"
+   ],
+   "sets": [
+    "10:12",
+    "11:4",
+    "11:9",
+    "14:12"
+   ],
+   "setsTotal": "3:1",
+   "point": "1:0"
+  },
+  {
+   "pos": "1-3",
+   "home": [
+    "Hartwig Hoppe"
+   ],
+   "away": [
+    "Isabell Mokosch"
+   ],
+   "sets": [],
+   "setsTotal": null,
+   "point": null
+  },
+  {
+   "pos": "2-4",
+   "home": [
+    "Uwe Wellnitz"
+   ],
+   "away": [
+    "Til Burmeister"
+   ],
+   "sets": [],
+   "setsTotal": null,
+   "point": null
+  },
+  {
+   "pos": "4-2",
+   "home": [
+    "Harry Jürß"
+   ],
+   "away": [
+    "Tim Blaffert"
+   ],
+   "sets": [],
+   "setsTotal": null,
+   "point": null
+  },
+  {
+   "pos": "1-4",
+   "home": [
+    "Hartwig Hoppe"
+   ],
+   "away": [
+    "Til Burmeister"
+   ],
+   "sets": [],
+   "setsTotal": null,
+   "point": null
+  },
+  {
+   "pos": "4-1",
+   "home": [
+    "Harry Jürß"
+   ],
+   "away": [
+    "Detlef Kahl"
+   ],
+   "sets": [],
+   "setsTotal": null,
+   "point": null
+  },
+  {
+   "pos": "2-3",
+   "home": [
+    "Uwe Wellnitz"
+   ],
+   "away": [
+    "Isabell Mokosch"
+   ],
+   "sets": [],
+   "setsTotal": null,
+   "point": null
+  },
+  {
+   "pos": "3-2",
+   "home": [
+    "Volker Wellnitz"
+   ],
+   "away": [
+    "Tim Blaffert"
+   ],
+   "sets": [],
+   "setsTotal": null,
+   "point": null
+  }
+ ],
+ "start": "19:00",
+ "end": "21:00",
+ "spectators": "8",
+ "notes": "Keine Spielbericht durch Spielleiter genehmigt. "
+}
