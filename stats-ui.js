@@ -193,6 +193,11 @@
     var root = $('#dialog-content'), roster = $('.roster-list', root), heading = $('.roster-heading', root), anchor = $('.team-dialog-links', root);
     if (!roster) return;
     var stats = $('.team-dialog-stats', root);
+    if (PHOTO[id] && stats) {
+      var im = document.createElement('img'), at = photoAttrs(id); im.className = 'team-dialog-photo'; im.sizes = '560px';
+      Object.keys(at).forEach(function (k) { im.setAttribute(k, at[k]); });
+      root.insertBefore(im, stats);
+    }
     if (S.teams[id] && stats) stats.insertAdjacentHTML('beforeend', teamForm(id));
     var ps = S.players.filter(function (p) { return p.byTeam[id]; }).sort(function (a, b) { return b.byTeam[id][0] - a.byTeam[id][0] || a.byTeam[id][1] - b.byTeam[id][1]; });
     var tabs = [['Tabelle', table(id)],
@@ -218,6 +223,28 @@
     var f = upcoming(id)[0]; if (!f) return '';
     return '<h3 class="roster-heading">Nächstes Spiel · ' + esc(f.day + ', ' + day(f.date)) + ' · ' + esc(f.time) + ' Uhr · ' + (f.home ? 'zu Hause' : 'auswärts') + '</h3>' + duel(f) +
       '<p><button type="button" class="text-link cal-open" data-calendar="' + id + '">Termine in den Kalender</button></p>';
+  }
+  /* Mannschaftsbilder: links neben der Liste (wechselt mit der Auswahl) und oben im Mannschaftsfenster */
+  var PHOTO = {
+    I: ['erste-mannschaft-2026', 2000, 1243, 'Unsere Erste.'], II: ['mannschaft-2', 1600, 994, 'Unsere Zweite.'], III: ['mannschaft-3', 1600, 994, 'Unsere Dritte.'],
+    IV: ['mannschaft-4', 1600, 994, 'Unsere Vierte.'], V: ['mannschaft-5', 1600, 994, 'Unsere Fünfte.'], U19: ['jugend-banner-2026', 1536, 592, 'Unser Nachwuchs.']
+  };
+  function photoAttrs(id) {
+    var p = PHOTO[id];
+    return { src: 'assets/' + p[0] + '-900.webp', srcset: 'assets/' + p[0] + '-900.webp 900w, assets/' + p[0] + '.webp ' + p[1] + 'w', width: p[1], height: p[2], alt: TEAM[id] + ' des Güstrower SC 09' };
+  }
+  function teamPhoto() {
+    var fig = $('.current-team-photo'); if (!fig) return;
+    var img = $('img', fig), cap = $('figcaption', fig), now = 'I';
+    function pick(id) {
+      if (id === now || !PHOTO[id]) return; now = id;
+      var a = photoAttrs(id), t = D.teams.filter(function (x) { return x.id === id; })[0];
+      Object.keys(a).forEach(function (k) { img.setAttribute(k, a[k]); });
+      cap.innerHTML = PHOTO[id][3] + '<span>' + esc(t.league.replace(/ (Herren|Erwachsene)/, '')) + ' · Saison ' + esc(D.season) + '</span>';
+    }
+    $$('.team-row[data-team]').forEach(function (b) {
+      ['pointerenter', 'focus', 'click'].forEach(function (e) { b.addEventListener(e, function () { pick(b.dataset.team); }); });
+    });
   }
   function teamRows() {
     $$('.team-row[data-team]').forEach(function (b) {
@@ -266,6 +293,6 @@
     if (c) calendar(c.dataset.calendar || $('#match-team').value);
   });
   document.addEventListener('DOMContentLoaded', function () {
-    [board, teamRows, reports, homeDuel].forEach(function (fn) { try { fn(); } catch (e) { console.warn(fn.name, e); } });
+    [board, teamRows, teamPhoto, reports, homeDuel].forEach(function (fn) { try { fn(); } catch (e) { console.warn(fn.name, e); } });
   });
 })();

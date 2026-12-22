@@ -9,6 +9,11 @@
     { album: 'Saison 2026/27', src: 'assets/jugend-kem-gnoien-2026.webp', w: 1600, h: 1200, alt: 'GSC-Jugendliche und Trainer mit Medaillen und Urkunden bei den Kreismeisterschaften in Gnoien', caption: 'Jugend-Kreismeisterschaften in Gnoien' },
     { album: 'Saison 2026/27', src: 'assets/erste-mannschaft-2026.webp', w: 2000, h: 1243, alt: 'Die erste Mannschaft des Güstrower SC 09', caption: 'Unsere 1. Mannschaft · Landesliga West' },
     { album: 'Saison 2026/27', src: 'assets/jugend-banner-2026.webp', w: 1536, h: 592, alt: 'Die GSC-Jugend präsentiert das neue grün-gelbe Tischtennisbanner', caption: 'Unser neues Banner – vorgestellt von der Jugend' },
+    { album: 'Mannschaften', src: 'assets/erste-mannschaft-2026.webp', w: 2000, h: 1243, alt: '1. Mannschaft des Güstrower SC 09', caption: '1. Mannschaft · Landesliga West' },
+    { album: 'Mannschaften', src: 'assets/mannschaft-2.webp', w: 1600, h: 994, alt: '2. Mannschaft des Güstrower SC 09', caption: '2. Mannschaft · Bezirksklasse Nordost 1' },
+    { album: 'Mannschaften', src: 'assets/mannschaft-3.webp', w: 1600, h: 994, alt: '3. Mannschaft des Güstrower SC 09', caption: '3. Mannschaft · Bezirksklasse Nordost 1' },
+    { album: 'Mannschaften', src: 'assets/mannschaft-4.webp', w: 1600, h: 994, alt: '4. Mannschaft des Güstrower SC 09', caption: '4. Mannschaft · Kreisliga Rostock Land' },
+    { album: 'Mannschaften', src: 'assets/mannschaft-5.webp', w: 1600, h: 994, alt: '5. Mannschaft des Güstrower SC 09', caption: '5. Mannschaft · 3. Kreisklasse' },
     { album: 'Training & Vereinsleben', src: 'assets/vereinsleben-training.webp', w: 1448, h: 734, alt: 'Nachwuchsspieler beim Training an der Platte in der Sporthalle', caption: 'Nachwuchstraining' },
     { album: 'Training & Vereinsleben', src: 'assets/vereinsleben-jugendgruppe.webp', w: 1800, h: 1350, alt: 'Kinder und Jugendliche des GSC in der Sporthalle bei einer Besprechung', caption: 'Unser Nachwuchs in der Halle' },
     { album: 'Training & Vereinsleben', src: 'assets/vereinsleben-mannschaft.webp', w: 1024, h: 1002, alt: 'Vier GSC-Spieler in Vereinstrikots stehen Arm in Arm in der Halle', caption: 'Teamgeist an der Platte' }
@@ -125,7 +130,7 @@
 
     function show(album) {
       current = GALLERY.filter(function (p) { return p.album === album; });
-      grid.textContent = '';
+      grid.textContent = ''; grid.classList.toggle('is-teams', album === 'Mannschaften'); // Mannschaftsbilder nicht beschneiden
       current.forEach(function (p, i) {
         var li = el('li'), b = el('button'), im = el('img');
         b.type = 'button'; b.setAttribute('aria-label', p.alt + ' – Bild groß ansehen');

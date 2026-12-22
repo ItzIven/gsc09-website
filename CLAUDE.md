@@ -53,6 +53,8 @@ V `5. MANNSCHAFT · 3. KREISKLASSE` · U19 `NACHWUCHS · LANDESLIGA JUNGEN 19 WE
 - Mini-Spiel „Ball hochhalten“ (`game.js`, Streifen `#spiel` über dem Training): Bestwert nur im Browser des Spielers.
 - Porträts: freigestellte PNGs (Dateiname = Spielername) mit `python3 scripts/build_portraits.py <Ordner>` aufbereiten.
   Nur mit Einverständnis der Abgebildeten, bei Minderjährigen der Eltern. Ohne Porträt erscheinen die Initialen.
+- Mannschaftsbilder II–V: `node scripts/build_team_images.cjs II III IV V` setzt sie aus den Porträts und der Meldung in `data.js` zusammen
+  (nach einer neuen Meldung oder neuen Porträts neu erzeugen, PNG nach .webp und -900.webp wandeln). Zuordnung: `PHOTO` in `stats-ui.js`.
 - `motion.js`: Ball im Kopfbereich und Einblendungen, bei „Bewegung reduzieren“ abgeschaltet.
 
 ## Weitere Bausteine (extras.js / extras.css)
