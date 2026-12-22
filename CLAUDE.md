@@ -50,6 +50,7 @@ V `5. MANNSCHAFT · 3. KREISKLASSE` · U19 `NACHWUCHS · LANDESLIGA JUNGEN 19 WE
   sie stecken in den Kalendern der Abonnenten. Vorschau aufs nächste Spiel (Platz, Form, Hinspiel) entsteht aus `clicktt/tables.json`.
 - Ergebnisbild für Instagram (`share.js`): Knopf in jedem Bericht und im Mannschaftsfenster unter „Spiele“. Wird im Browser gezeichnet,
   eigene Fotos werden nicht hochgeladen. U19 ohne Einzelnamen.
+- Mini-Spiel „Ball hochhalten“ (`game.js`, Streifen `#spiel` über dem Training): Bestwert nur im Browser des Spielers.
 - `motion.js`: Ball im Kopfbereich und Einblendungen, bei „Bewegung reduzieren“ abgeschaltet.
 
 ## Weitere Bausteine (extras.js / extras.css)
