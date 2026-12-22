@@ -9,6 +9,10 @@
     { album: 'Saison 2026/27', src: 'assets/jugend-kem-gnoien-2026.webp', w: 1600, h: 1200, alt: 'GSC-Jugendliche und Trainer mit Medaillen und Urkunden bei den Kreismeisterschaften in Gnoien', caption: 'Jugend-Kreismeisterschaften in Gnoien' },
     { album: 'Saison 2026/27', src: 'assets/erste-mannschaft-2026.webp', w: 2000, h: 1243, alt: 'Die erste Mannschaft des Güstrower SC 09', caption: 'Unsere 1. Mannschaft · Landesliga West' },
     { album: 'Saison 2026/27', src: 'assets/jugend-banner-2026.webp', w: 1536, h: 592, alt: 'Die GSC-Jugend präsentiert das neue grün-gelbe Tischtennisbanner', caption: 'Unser neues Banner – vorgestellt von der Jugend' },
+    { album: 'Landesmeisterschaften 2026', src: 'assets/lem-2026-enya.webp', w: 1512, h: 1764, alt: 'Enya Raetsch mit Bronzemedaille und Urkunde für Platz drei im Mädchen-19-Doppel', caption: 'Enya Raetsch mit Bronzemedaille und Urkunde' },
+    { album: 'Landesmeisterschaften 2026', src: 'assets/lem-2026-siegerehrung.webp', w: 1462, h: 877, alt: 'Siegerehrung im Mädchen-19-Doppel mit Medaillen und Urkunden', caption: 'Siegerehrung im Mädchen-19-Doppel' },
+    { album: 'Landesmeisterschaften 2026', src: 'assets/lem-2026-halle.webp', w: 1600, h: 1200, alt: 'Blick in die Fritz-Sdunek-Halle in Zinnowitz während der Spiele', caption: 'Fritz-Sdunek-Halle in Zinnowitz' },
+    { album: 'Landesmeisterschaften 2026', src: 'assets/lem-2026-teilnehmer.webp', w: 1600, h: 1200, alt: 'Teilnehmerinnen und Teilnehmer der Landesmeisterschaften in der Halle', caption: 'Volle Halle bei den Landesmeisterschaften' },
     { album: 'Mannschaften', src: 'assets/erste-mannschaft-2026.webp', w: 2000, h: 1243, alt: '1. Mannschaft des Güstrower SC 09', caption: '1. Mannschaft · Landesliga West' },
     { album: 'Mannschaften', src: 'assets/mannschaft-2.webp', w: 1600, h: 994, alt: '2. Mannschaft des Güstrower SC 09', caption: '2. Mannschaft · Bezirksklasse Nordost 1' },
     { album: 'Mannschaften', src: 'assets/mannschaft-3.webp', w: 1600, h: 994, alt: '3. Mannschaft des Güstrower SC 09', caption: '3. Mannschaft · Bezirksklasse Nordost 1' },
@@ -200,6 +204,12 @@
     if (location.hash === '#impressum') btn.click();
   }
 
+  /* ---------- Große News unter dem Kopfbild: verschwindet nach dem Datum in data-bis ---------- */
+  function topNews() {
+    var n = document.getElementById('top-news');
+    if (n && n.dataset.bis && new Date() > new Date(n.dataset.bis + 'T23:59:59')) n.hidden = true;
+  }
+
   /* ---------- Website als App auf dem Startbildschirm ---------- */
   var installPrompt = null;
   window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); installPrompt = e; });
@@ -216,6 +226,6 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    [groupReportWeeks, nextHomeGame, gallery, trialForm, impressum, app].forEach(function (fn) { try { fn(); } catch (e) { console.warn(fn.name, e); } });
+    [groupReportWeeks, nextHomeGame, gallery, trialForm, impressum, app, topNews].forEach(function (fn) { try { fn(); } catch (e) { console.warn(fn.name, e); } });
   });
 })();
