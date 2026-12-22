@@ -58,6 +58,8 @@ V `5. MANNSCHAFT · 3. KREISKLASSE` · U19 `NACHWUCHS · LANDESLIGA JUNGEN 19 WE
   am Spieltag der 1. Mannschaft Livestream-Link zu YouTube – gestreamt wird nur bei der Ersten). Nichts zu pflegen.
 - **Galerie** (`#galerie`): Bilder in der Liste `GALLERY` oben in `extras.js` ergänzen (`album` = Saison oder Thema,
   Breite/Höhe angeben, Bild als .webp nach `assets/`). Neue Alben erscheinen automatisch als Reiter.
+  Zu jedem Galeriebild gehört eine kleine Fassung `<name>-900.webp` (900 px breit), sonst bleibt die Vorschau leer.
+- **App**: `manifest.webmanifest` und `assets/app-*.png` (Symbol auf dem Startbildschirm), Anleitung über „Als App nutzen“ im Fuß.
 - **Probetraining** (`#probetraining`): öffnet eine vorausgefüllte E-Mail an Matthias, speichert keine Daten.
 - **Impressum**: `<template id="impressum-template">` in `index.html`.
 - **Teilen-Vorschau**: `assets/og-image.jpg` (1200×630) und `og:`-Tags im `<head>`.

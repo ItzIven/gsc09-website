@@ -74,7 +74,7 @@
       var start = new Date(f.date + 'T' + f.time + ':00');
       return start.getTime() + 3 * 3600e3 > now.getTime(); // bis 3 h nach Beginn anzeigen
     }).sort(function (a, b) { return (a.date + a.time).localeCompare(b.date + b.time); });
-    if (!games.length) return;
+    if (!games.length) { box.hidden = true; return; }
 
     var g = games[0], start = new Date(g.date + 'T' + g.time + ':00');
     var team = (data.teams || []).filter(function (t) { return g.teams && t.id === g.teams[0]; })[0];
@@ -129,7 +129,7 @@
       current.forEach(function (p, i) {
         var li = el('li'), b = el('button'), im = el('img');
         b.type = 'button'; b.setAttribute('aria-label', p.alt + ' – Bild groß ansehen');
-        im.src = p.src; im.alt = ''; im.width = p.w; im.height = p.h; im.loading = 'lazy'; im.decoding = 'async';
+        im.src = p.src.replace('.webp', '-900.webp'); im.alt = ''; im.width = p.w; im.height = p.h; im.loading = 'lazy'; im.decoding = 'async';
         b.appendChild(im); b.appendChild(el('span', null, p.caption));
         b.addEventListener('click', function () { open(i); });
         li.appendChild(b); grid.appendChild(li);
@@ -195,7 +195,22 @@
     if (location.hash === '#impressum') btn.click();
   }
 
+  /* ---------- Website als App auf dem Startbildschirm ---------- */
+  var installPrompt = null;
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); installPrompt = e; });
+  function app() {
+    var btn = document.querySelector('[data-app]'), dlg = document.getElementById('info-dialog');
+    if (!btn || !dlg) return;
+    if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) { btn.hidden = true; return; }
+    btn.addEventListener('click', function () {
+      if (installPrompt) { installPrompt.prompt(); installPrompt = null; return; }
+      document.getElementById('dialog-content').innerHTML = '<h2 id="dialog-title">GSC 09 auf dem Startbildschirm</h2><p>Ohne App-Store: Die Website bekommt ein eigenes Symbol und öffnet sich wie eine App.</p>' +
+        '<h3>iPhone und iPad</h3><p>In Safari auf „Teilen“ tippen, dann „Zum Home-Bildschirm“ wählen.</p><h3>Android</h3><p>In Chrome das Menü mit den drei Punkten öffnen, dann „Zum Startbildschirm hinzufügen“ oder „App installieren“ wählen.</p>';
+      dlg.showModal();
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
-    [groupReportWeeks, nextHomeGame, gallery, trialForm, impressum].forEach(function (fn) { try { fn(); } catch (e) { console.warn(fn.name, e); } });
+    [groupReportWeeks, nextHomeGame, gallery, trialForm, impressum, app].forEach(function (fn) { try { fn(); } catch (e) { console.warn(fn.name, e); } });
   });
 })();

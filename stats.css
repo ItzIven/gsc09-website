@@ -249,3 +249,25 @@ dialog .source-note{font-size:12px}
   .flow{padding:16px 14px 12px;margin-inline:-6px}
   .flow circle{r:9px}.flow polyline{stroke-width:4}
 }
+
+/* ---------- Feinschliff Handy ---------- */
+.footer-main button,.footer-main a:not(.brand),.footer-bottom a{padding-block:8px!important}
+.next-match__teams{min-height:1.05em}
+@media(max-width:850px){
+  /* Nichts unter 11px */
+  .hero .eyebrow,main .eyebrow,main .section-head .eyebrow,main .eyebrow span,footer .footer-main button[data-impressum],.site-header .brand>span>span,footer .brand>span>span,.partners .eyebrow,.join-details .eyebrow,.archive-content .eyebrow,.list-caption,.image-label,.photo-credit,.hero-bottom,.brand>span>span,
+  .report-score-card>span,.current-news .news-index,.current-news .news-index>span,.match-report summary small,.match-date span,.match-pair small,.match-note,.source-note,
+  .team-standing,.team-row small,.team-photo figcaption span,.coaches dt,.youth-time>span,.schedule-head>span,.sponsor-role,.contact-role,.countdown dt,.about-tags span,
+  .footer-main,.footer-main a,.footer-main button,.footer-main>span,.footer-bottom,.footer-bottom a,.next-match__today,.document-link span,.venue-tag,.club-strip>div>span{font-size:11px}
+  .eyebrow,.brand>span>span,.hero-bottom{letter-spacing:.8px}
+  .hero .eyebrow{max-width:none}
+}
+@media(max-width:600px){
+  /* Ergebniskarten zum Wischen statt sechs Karten untereinander */
+  .news-grid.current-news{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 14px;scroll-padding-inline:20px;scrollbar-width:thin;scrollbar-color:#8ba18f transparent}
+  .current-news .news-item{flex:0 0 82%;scroll-snap-align:start}
+  .current-news .report-score-card{margin-bottom:12px;flex:1;aspect-ratio:auto;min-height:400px}
+  .current-news .report-score-card~h3,.current-news .report-score-card~.text-link{display:none}
+  .current-news .news-index{margin-bottom:0}
+  .current-news .report-score-card~.news-index>span{display:none}
+}
