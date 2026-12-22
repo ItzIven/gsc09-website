@@ -24,7 +24,7 @@ def minutes(r):
     return d if d > 0 else None
 
 def build(reports, tables):
-    players, doubles, teams, results, flows = {}, {}, {}, {}, {}
+    players, doubles, teams, results, flows, cards = {}, {}, {}, {}, {}, {}
     sets_n = balls = singles_n = 0
     longest_set = longest_match = None
     for r in sorted(reports, key=lambda r: (r["date"], r["time"] or "", r["meeting"])):
@@ -35,11 +35,18 @@ def build(reports, tables):
             opp = r["away" if side == "home" else "home"]
             diff = (h - a) * sign
             res = "S" if diff > 0 else "N" if diff < 0 else "U"
-            teams.setdefault(tid, []).append({"d": r["date"], "opp": opp, "home": side == "home", "score": r["score"], "r": res})
+            teams.setdefault(tid, []).append({"d": r["date"], "opp": opp, "home": side == "home", "score": r["score"], "r": res, "m": r["meeting"]})
             if tid == r["team"]:
                 results[r["meeting"]] = res
                 flow = "".join("1" if (g["point"] == "1:0") == (sign == 1) else "0" for g in r["games"] if g["point"])
                 if flow: flows[r["meeting"]] = flow
+                # Ergebnisbild: Einzelsiege je Spieler (nicht bei der U19)
+                top = {}
+                for g in r["games"]:
+                    if tid != "U19" and played(g) and not g["pos"].startswith("D") and (g["point"] == "1:0") == (sign == 1):
+                        top[g[side][0]] = top.get(g[side][0], 0) + 1
+                cards[r["meeting"]] = {"d": r["date"], "t": tid, "league": r["league"], "home": r["home"], "away": r["away"], "score": r["score"],
+                                       "top": sorted(top.items(), key=lambda x: (-x[1], x[0]))[:4]}
             if tid == "U19": continue
             for g in r["games"]:
                 if not played(g): continue
@@ -98,7 +105,7 @@ def build(reports, tables):
         m = max((p[key] for p in out), default=0)
         return {"value": m, "names": [p["name"] for p in out if p[key] == m]} if m >= minimum else None
     adult = [r for r in reports if r["team"] != "U19"]
-    return {"latest": latest, "tables": tables, "teams": teams, "results": results, "flows": flows,
+    return {"latest": latest, "tables": tables, "teams": teams, "results": results, "flows": flows, "cards": cards,
             "players": out, "doubles": dbl,
             "records": {"streak": top("best", 2), "five": top("fw", 2), "back": top("back"), "set": longest_set, "match": longest_match},
             "totals": {"matches": len(adult), "singles": singles_n, "sets": sets_n, "balls": balls, "players": len(out)}}

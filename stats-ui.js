@@ -182,6 +182,8 @@
       }).join('') + '</tbody></table></div>' +
       (t.rows.some(function (r) { return r.mark; }) ? '<p class="league-key"><span class="aufsteiger">Aufstieg</span><span class="relegation">Relegation</span><span class="absteiger">Abstieg</span></p>' : '');
   }
+  // Knopf für das Ergebnisbild (share.js)
+  function shareBtn(id) { return S.cards[id] ? '<button type="button" class="share-open" data-share="' + id + '">Bild<span class="sr-only"> zum Teilen erstellen</span></button>' : ''; }
   window.GSC_TEAM_EXTRAS = function (id) {
     var root = $('#dialog-content'), roster = $('.roster-list', root), heading = $('.roster-heading', root), anchor = $('.team-dialog-links', root);
     if (!roster) return;
@@ -190,7 +192,7 @@
     var ps = S.players.filter(function (p) { return p.byTeam[id]; }).sort(function (a, b) { return b.byTeam[id][0] - a.byTeam[id][0] || a.byTeam[id][1] - b.byTeam[id][1]; });
     var tabs = [['Tabelle', table(id)],
       ['Spieler', ps.length ? '<ul class="plain-list">' + ps.map(function (p) { return '<li><button data-player="' + esc(p.name) + '">' + esc(p.name) + '</button><b>' + p.byTeam[id].join(':') + '</b></li>'; }).join('') + '</ul><p class="source-note">Einzelbilanz in dieser Mannschaft. Name antippen für das Profil.</p>' : ''],
-      ['Spiele', nextGame(id) + ((S.teams[id] || []).length ? '<h3 class="roster-heading">Ergebnisse</h3><ul class="plain-list">' + S.teams[id].slice().reverse().map(function (g) { return '<li><span><time datetime="' + g.d + '">' + day(g.d) + '</time> ' + (g.home ? 'gegen ' : 'bei ') + esc(g.opp) + '</span><span class="wdl"><b>' + esc(g.score) + '</b><i class="' + g.r + '"><span class="sr-only">' + RES[g.r] + '</span><span aria-hidden="true">' + g.r + '</span></i></span></li>'; }).join('') + '</ul><p class="source-note">Ergebnisse in der Form Heim:Gast.</p>' : '')],
+      ['Spiele', nextGame(id) + ((S.teams[id] || []).length ? '<h3 class="roster-heading">Ergebnisse</h3><ul class="plain-list">' + S.teams[id].slice().reverse().map(function (g) { return '<li><span><time datetime="' + g.d + '">' + day(g.d) + '</time> ' + (g.home ? 'gegen ' : 'bei ') + esc(g.opp) + '</span><span class="wdl">' + shareBtn(g.m) + '<b>' + esc(g.score) + '</b><i class="' + g.r + '"><span class="sr-only">' + RES[g.r] + '</span><span aria-hidden="true">' + g.r + '</span></i></span></li>'; }).join('') + '</ul><p class="source-note">Ergebnisse in der Form Heim:Gast.</p>' : '')],
       ['Aufstellung', null]].filter(function (t) { return t[1] !== ''; });
     var bar = document.createElement('div'); bar.className = 'dialog-tabs'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Ansicht');
     var panes = tabs.map(function (t) {
@@ -238,7 +240,7 @@
       if (!flow) return;
       r.addEventListener('toggle', function () {
         if (!r.open || $('.flow', r)) return;
-        var meta = $('.report-meta', r); if (meta) meta.insertAdjacentHTML('afterend', flowChart(flow));
+        var meta = $('.report-meta', r); if (meta) meta.insertAdjacentHTML('afterend', flowChart(flow) + '<p><button type="button" class="button forest" data-share="' + id + '">Bild für Instagram</button></p>');
       });
       if (r.open) r.dispatchEvent(new Event('toggle'));
     });
