@@ -1,0 +1,191 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GSC 09 Tischtennis//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GSC 09 Tischtennis · 3. Mannschaft
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eee0f315709d2d0e019b@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260904T190000
+DTEND;TZID=Europe/Berlin:20260904T220000
+SUMMARY:Güstrower SC II – Güstrower SC III 10:5
+DESCRIPTION:2. Mannschaft / 3. Mannschaft · Bezirksklasse Herren Nordost
+  1\nErgebnis 10:5 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:935a2c3136ffae02582d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260911T190000
+DTEND;TZID=Europe/Berlin:20260911T220000
+SUMMARY:Güstrower SC III – KSG Lalendorf/Wattmannshagen 8:10
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 8:1
+ 0 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:6702fea2319d7b0878ec@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260915T190000
+DTEND;TZID=Europe/Berlin:20260915T220000
+SUMMARY:SV Aufbau Liessow/Diekhof – Güstrower SC III 10:2
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 10:
+ 2 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:b1c22dd01c15bba0b2ba@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261009T190000
+DTEND;TZID=Europe/Berlin:20261009T220000
+SUMMARY:Güstrower SC III – KV Lohmen 10:3
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 10:
+ 3 (Heim:Gast)\nverlegt\, ursprünglicher Termin: Fr. 02.10.2026 19:00\nh
+ ttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:e0547221113dadc8c531@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261030T190000
+DTEND;TZID=Europe/Berlin:20261030T220000
+SUMMARY:Güstrower SC III – TSG Neubukow 9:9
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 9:9
+  (Heim:Gast)\nverlegt\, ursprünglicher Termin: Fr. 16.10.2026 19:00\nht
+ tps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:9f798168b7254bc74368@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261120T190000
+DTEND;TZID=Europe/Berlin:20261120T220000
+SUMMARY:Güstrower SC III – TTC Kröpelin III 10:7
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 10:
+ 7 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:cf62664480ff7b895396@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261203T190000
+DTEND;TZID=Europe/Berlin:20261203T220000
+SUMMARY:Schwaaner SV – Güstrower SC III 10:7
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 10:
+ 7 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:b569247a3f2b157f115a@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T190000
+DTEND;TZID=Europe/Berlin:20261211T220000
+SUMMARY:Güstrower SC III – Gülzower SV 6:10
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 6:1
+ 0 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:523f8c4715d38e539a7d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270108T190000
+DTEND;TZID=Europe/Berlin:20270108T220000
+SUMMARY:Güstrower SC III – Güstrower SC II
+DESCRIPTION:3. Mannschaft / 2. Mannschaft · Bezirksklasse Herren Nordost
+  1\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:ffaa6930a86d111150e8@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270115T190000
+DTEND;TZID=Europe/Berlin:20270115T220000
+SUMMARY:KSG Lalendorf/Wattmannshagen – Güstrower SC III
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:b2def142e5dbe421d0b2@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270122T190000
+DTEND;TZID=Europe/Berlin:20270122T220000
+SUMMARY:Güstrower SC III – SV Aufbau Liessow/Diekhof
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:62795fac936c31d31d8b@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270127T190000
+DTEND;TZID=Europe/Berlin:20270127T220000
+SUMMARY:KV Lohmen – Güstrower SC III
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:3cfda93e42bf72fd4f0e@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270204T190000
+DTEND;TZID=Europe/Berlin:20270204T220000
+SUMMARY:TSG Neubukow – Güstrower SC III
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:5831ff3df351b9e72e89@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270303T190000
+DTEND;TZID=Europe/Berlin:20270303T220000
+SUMMARY:TTC Kröpelin III – Güstrower SC III
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b51e04c8555744102e0@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270312T190000
+DTEND;TZID=Europe/Berlin:20270312T220000
+SUMMARY:Güstrower SC III – Schwaaner SV
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:fc789677e89f7b08fa18@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270318T190000
+DTEND;TZID=Europe/Berlin:20270318T220000
+SUMMARY:Gülzower SV – Güstrower SC III
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,189 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GSC 09 Tischtennis//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GSC 09 Tischtennis · 4. Mannschaft
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9d21e641600019535a0d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260831T190000
+DTEND;TZID=Europe/Berlin:20260831T220000
+SUMMARY:Güstrower SC IV – SV Aufbau Liessow/Diekhof II 5:10
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 5:10
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:637b9013c0b850e3c88f@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260915T190000
+DTEND;TZID=Europe/Berlin:20260915T220000
+SUMMARY:TTV Teterow – Güstrower SC IV 3:10
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 3:10
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:e3d1fae5cd97c0b41758@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260928T190000
+DTEND;TZID=Europe/Berlin:20260928T220000
+SUMMARY:Güstrower SC IV – SV Empor Kühlungsborn 10:4
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 10:4
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:3ec6570899b46c88d45f@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261012T190000
+DTEND;TZID=Europe/Berlin:20261012T220000
+SUMMARY:FSV Rühn III – Güstrower SC IV 1:10
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 1:10
+  (Heim:Gast)\nverlegt auf unbestimmten Termin\nhttps://www.gsc09tischten
+ nis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:15a4c93ff6d3449773b1@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261026T190000
+DTEND;TZID=Europe/Berlin:20261026T220000
+SUMMARY:Güstrower SC IV – TTV Laage 9:9
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 9:9 
+ (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:ac587048caf5a18fd373@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261104T190000
+DTEND;TZID=Europe/Berlin:20261104T220000
+SUMMARY:SSV Satow – Güstrower SC IV 10:2
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 10:2
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:46023c48c2d4907dabc1@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261123T190000
+DTEND;TZID=Europe/Berlin:20261123T220000
+SUMMARY:Güstrower SC IV – TSV Einheit Tessin 6:10
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 6:10
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:5a4ed86b9a6938bf7ed1@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T190000
+DTEND;TZID=Europe/Berlin:20261211T220000
+SUMMARY:KSG Lalendorf/Wattmannshagen II – Güstrower SC IV 10:1
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 10:1
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:6f246d311f0e06d18cc7@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270105T190000
+DTEND;TZID=Europe/Berlin:20270105T220000
+SUMMARY:SV Aufbau Liessow/Diekhof II – Güstrower SC IV
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:42ab4d859ef61e192a4d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270118T190000
+DTEND;TZID=Europe/Berlin:20270118T220000
+SUMMARY:Güstrower SC IV – TTV Teterow
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:32ca8279266518063bac@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270125T190000
+DTEND;TZID=Europe/Berlin:20270125T220000
+SUMMARY:SV Empor Kühlungsborn – Güstrower SC IV
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:ab2864aca91832f550ff@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270201T190000
+DTEND;TZID=Europe/Berlin:20270201T220000
+SUMMARY:Güstrower SC IV – FSV Rühn III
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:67b5d97ca8516ba725f5@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270224T190000
+DTEND;TZID=Europe/Berlin:20270224T220000
+SUMMARY:TTV Laage – Güstrower SC IV
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:6140af7010f4f25108e9@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270301T190000
+DTEND;TZID=Europe/Berlin:20270301T220000
+SUMMARY:Güstrower SC IV – SSV Satow
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:4374351740c2a5e5728d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270312T193000
+DTEND;TZID=Europe/Berlin:20270312T223000
+SUMMARY:TSV Einheit Tessin – Güstrower SC IV
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nverlegt\, urs
+ prünglicher Termin: Fr. 12.03.2027 19:00\nhttps://www.gsc09tischtennis.
+ de/
+END:VEVENT
+BEGIN:VEVENT
+UID:e6ade2c7999d2d3f7af5@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270315T190000
+DTEND;TZID=Europe/Berlin:20270315T220000
+SUMMARY:Güstrower SC IV – KSG Lalendorf/Wattmannshagen II
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+END:VCALENDAR

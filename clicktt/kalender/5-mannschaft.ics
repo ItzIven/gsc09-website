@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GSC 09 Tischtennis//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GSC 09 Tischtennis · 5. Mannschaft
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ce40536bdaaad6b4d127@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260904T190000
+DTEND;TZID=Europe/Berlin:20260904T220000
+SUMMARY:KSG Lalendorf/Wattmannshagen V – Güstrower SC V 6:10
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 6:10 (Heim:G
+ ast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:a7f31e0983ea02bcbf2d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260914T190000
+DTEND;TZID=Europe/Berlin:20260914T220000
+SUMMARY:Güstrower SC V – TTV Laage III 10:2
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 10:2 (Heim:G
+ ast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:0b414fc254ad83030c2d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261002T191500
+DTEND;TZID=Europe/Berlin:20261002T221500
+SUMMARY:Schwaaner SV IV – Güstrower SC V 3:10
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 3:10 (Heim:G
+ ast)\nverlegt\, ursprünglicher Termin: Fr. 02.10.2026 19:00\nhttps://ww
+ w.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:a1c83e887a0044e209eb@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261007T190000
+DTEND;TZID=Europe/Berlin:20261007T220000
+SUMMARY:SSV Satow III – Güstrower SC V 10:0
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 10:0 (Heim:G
+ ast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:aa2023132d13dbcb51cd@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261102T191000
+DTEND;TZID=Europe/Berlin:20261102T221000
+SUMMARY:Güstrower SC V – TTV Teterow IV 4:10
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 4:10 (Heim:G
+ ast)\nverlegt\, ursprünglicher Termin: Mo. 02.11.2026 19:00\nhttps://ww
+ w.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:692e7aae6c59a10c8d13@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261116T190000
+DTEND;TZID=Europe/Berlin:20261116T220000
+SUMMARY:Güstrower SC V – Gnoiener SV IV 10:5
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 10:5 (Heim:G
+ ast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:96d52fc2ae1b15b3b80d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261130T190000
+DTEND;TZID=Europe/Berlin:20261130T220000
+SUMMARY:Güstrower SC V – TSG Neubukow II 1:10
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 1:10 (Heim:G
+ ast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:10509b85b349ee60014c@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270111T190000
+DTEND;TZID=Europe/Berlin:20270111T220000
+SUMMARY:Güstrower SC V – KSG Lalendorf/Wattmannshagen V
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:23f1fb1fbe74ff6927cc@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270120T190000
+DTEND;TZID=Europe/Berlin:20270120T220000
+SUMMARY:TTV Laage III – Güstrower SC V
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:b408800cac572cdd348f@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270125T190000
+DTEND;TZID=Europe/Berlin:20270125T220000
+SUMMARY:Güstrower SC V – Schwaaner SV IV
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:1c68fc0844a5e342b0fe@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270222T190000
+DTEND;TZID=Europe/Berlin:20270222T220000
+SUMMARY:Güstrower SC V – SSV Satow III
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:4f82b99d2b8835c7258c@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270309T190000
+DTEND;TZID=Europe/Berlin:20270309T220000
+SUMMARY:TTV Teterow IV – Güstrower SC V
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:b8e5c8437c2ee1639ba1@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270315T190000
+DTEND;TZID=Europe/Berlin:20270315T220000
+SUMMARY:Gnoiener SV IV – Güstrower SC V
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:1ab8de0222ab2d9aa13d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270408T190000
+DTEND;TZID=Europe/Berlin:20270408T220000
+SUMMARY:TSG Neubukow II – Güstrower SC V
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+END:VEVENT
+END:VCALENDAR
