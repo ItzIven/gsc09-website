@@ -104,6 +104,23 @@ dialog .cal-links a{text-decoration:none;justify-content:center;text-align:cente
 .cal-copy{display:flex;align-items:stretch;margin-top:7px}.cal-copy input{margin:0;flex:1}
 .cal-copy button{border:0;background:var(--forest);color:#fff;font-size:14px;font-weight:700;padding:0 18px}
 
+/* Ergebnisbild */
+.share-open{background:none;border:1px solid #b9c6bd;color:var(--forest);font-size:12px;font-weight:700;padding:3px 9px;margin-right:8px}
+.share-open:hover{border-color:var(--forest)}
+.share-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:26px;align-items:start}
+.share-preview{width:100%;height:auto;background:var(--forest);aspect-ratio:4/5;object-fit:contain}
+.share-preview.is-story{aspect-ratio:9/16}
+.share-grid h3{font-size:13px;margin:0 0 8px}
+.share-pick{display:flex;margin-bottom:22px}
+.share-pick button{flex:1;border:1px solid var(--forest);background:none;color:var(--forest);font-size:14px;font-weight:700;padding:11px 8px}
+.share-pick button[aria-pressed="true"]{background:var(--forest);color:#fff}
+.share-photo{display:block;border:1px dashed #8ba18f;padding:14px;font-size:14px;font-weight:700;text-align:center;cursor:pointer;margin-bottom:8px}
+.share-photo:focus-within{outline:3px solid #be9d02;outline-offset:3px}
+.share-photo input{position:absolute;opacity:0;width:1px;height:1px}
+.share-clear{background:none;border:0;padding:4px 0;font-size:13px;text-decoration:underline;color:var(--ink)}
+.share-side .button{width:100%;justify-content:center;margin-top:18px}
+@media(max-width:600px){.share-grid{grid-template-columns:1fr}.share-preview{max-height:52vh}}
+
 /* Fenster */
 dialog .dialog-tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:0 0 20px;overflow-x:auto}
 .dialog-tabs button{border:0;border-bottom:3px solid transparent;background:none;color:var(--muted);font-size:14px;font-weight:700;padding:9px 11px;white-space:nowrap}

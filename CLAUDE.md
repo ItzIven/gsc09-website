@@ -48,6 +48,8 @@ V `5. MANNSCHAFT · 3. KREISKLASSE` · U19 `NACHWUCHS · LANDESLIGA JUNGEN 19 WE
   Farben der Ergebniskarten (Sieg/Remis/Niederlage) entstehen automatisch über die Meeting-ID in `data-source-url`.
 - Kalender-Abos: `scripts/build_calendar.py` schreibt täglich `clicktt/kalender/*.ics` aus `data.js`. Dateinamen nie ändern,
   sie stecken in den Kalendern der Abonnenten. Vorschau aufs nächste Spiel (Platz, Form, Hinspiel) entsteht aus `clicktt/tables.json`.
+- Ergebnisbild für Instagram (`share.js`): Knopf in jedem Bericht und im Mannschaftsfenster unter „Spiele“. Wird im Browser gezeichnet,
+  eigene Fotos werden nicht hochgeladen. U19 ohne Einzelnamen.
 - `motion.js`: Ball im Kopfbereich und Einblendungen, bei „Bewegung reduzieren“ abgeschaltet.
 
 ## Weitere Bausteine (extras.js / extras.css)
