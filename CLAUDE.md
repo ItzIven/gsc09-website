@@ -46,6 +46,8 @@ V `5. MANNSCHAFT · 3. KREISKLASSE` · U19 `NACHWUCHS · LANDESLIGA JUNGEN 19 WE
   Alle Bilanzen werden gezeigt, auch negative – aber keine Negativrekorde oder Schlusslicht-Listen. Form = letzte 10 Einzel (mind. 8 gespielt, letzter Einsatz max. 45 Tage her).
 - Mannschaftsfenster (Tabelle, Spieler, Ergebnisse, Aufstellung), Spielerprofile, Spielverlaufs-Grafik in jedem Bericht und die
   Farben der Ergebniskarten (Sieg/Remis/Niederlage) entstehen automatisch über die Meeting-ID in `data-source-url`.
+- Kalender-Abos: `scripts/build_calendar.py` schreibt täglich `clicktt/kalender/*.ics` aus `data.js`. Dateinamen nie ändern,
+  sie stecken in den Kalendern der Abonnenten. Vorschau aufs nächste Spiel (Platz, Form, Hinspiel) entsteht aus `clicktt/tables.json`.
 - `motion.js`: Ball im Kopfbereich und Einblendungen, bei „Bewegung reduzieren“ abgeschaltet.
 
 ## Weitere Bausteine (extras.js / extras.css)

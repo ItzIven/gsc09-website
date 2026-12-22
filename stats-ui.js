@@ -25,6 +25,57 @@
     }).join('') + '</span>';
   }
 
+  /* ---------- Vorschau: beide Teams mit Tabellenplatz und Form ---------- */
+  var tidy = function (n) { return String(n || '').replace(/\s+/g, ' ').trim(); };
+  function today() { return new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(new Date()); }
+  function upcoming(id) {
+    return D.fixtures.filter(function (f) {
+      return !f.score && f.date && f.date >= today() && !/entfällt|zurückgezogen|unbestimmten/i.test(f.note || '') && (id ? f.teams.indexOf(id) >= 0 : f.home);
+    }).sort(function (a, b) { return (a.date + a.time).localeCompare(b.date + b.time); });
+  }
+  function duel(f) {
+    var t = S.tables && S.tables[f.teams[0]]; if (!t) return '';
+    var names = [tidy(f.homeName), tidy(f.awayName)];
+    var rows = names.map(function (n) { return t.rows.filter(function (r) { return r.name === n; })[0]; });
+    if (!rows[0] || !rows[1] || !rows[0].rank || !rows[1].rank) return '';
+    var side = function (r, i) {
+      return '<div><strong>' + esc(names[i]) + '</strong><b>Platz ' + r.rank + '</b><span>' + esc(r.points) + ' Punkte</span>' + (r.form ? '<span class="wdl" role="img" aria-label="Letzte Spiele: ' + r.form.split('').map(function (c) { return RES[c]; }).join(', ') + '">' +
+        r.form.split('').map(function (c) { return '<i class="' + c + '">' + c + '</i>'; }).join('') + '</span>' : '') + '</div>';
+    };
+    var first = D.fixtures.filter(function (g) { return g.score && g.leagueCode === f.leagueCode && tidy(g.homeName) === names[1] && tidy(g.awayName) === names[0]; })[0];
+    return '<div class="duel">' + side(rows[0], 0) + side(rows[1], 1) + (first ? '<p>Hinspiel: ' + esc(names[1]) + ' – ' + esc(names[0]) + ' <b>' + esc(first.score) + '</b></p>' : '') + '</div>';
+  }
+  function homeDuel() {
+    var card = $('#heimspiel .next-match__card'), f = upcoming()[0];
+    // Nur ergänzen, wenn oben wirklich dieses Spiel angekündigt ist
+    if (!card || !f || tidy($('[data-nm="teams"]', card).textContent) !== tidy(f.homeName) + ' vs. ' + tidy(f.awayName)) return;
+    card.insertAdjacentHTML('beforeend', duel(f));
+  }
+
+  /* ---------- Kalender-Abo ---------- */
+  var ICS = { all: 'alle', I: '1-mannschaft', II: '2-mannschaft', III: '3-mannschaft', IV: '4-mannschaft', V: '5-mannschaft', U19: 'nachwuchs-u19' };
+  function calendar(id) {
+    show('<p class="eyebrow">SPIELTERMINE</p><h2 id="dialog-title">Kalender abonnieren</h2><p>Die Punktspiele stehen in deinem Kalender. Verlegungen und Ergebnisse kommen automatisch nach.</p>' +
+      '<label class="cal-team" for="cal-team">Mannschaft<select id="cal-team"><option value="all">Alle Mannschaften</option>' + Object.keys(TEAM).map(function (t) { return '<option value="' + t + '"' + (t === id ? ' selected' : '') + '>' + TEAM[t] + '</option>'; }).join('') + '</select></label>' +
+      '<div class="cal-links"><a class="button forest" data-cal="apple">iPhone, iPad und Mac</a><a class="button forest" data-cal="google" target="_blank" rel="noopener noreferrer">Google Kalender</a></div>' +
+      '<label class="cal-team" for="cal-url">Adresse für Outlook und andere Kalender<span class="cal-copy"><input id="cal-url" readonly><button type="button">Kopieren</button></span></label>' +
+      '<p class="source-note">Wie oft der Kalender nachlädt, bestimmt die App. Bei Google kann es einen Tag oder länger dauern. Kurzfristige Verlegungen stehen immer zuerst bei click-TT.</p>');
+    var sel = $('#cal-team'), url = $('#cal-url'), copy = $('.cal-copy button');
+    function set() {
+      var path = 'www.gsc09tischtennis.de/clicktt/kalender/' + ICS[sel.value] + '.ics';
+      $('[data-cal="apple"]').href = 'webcal://' + path;
+      $('[data-cal="google"]').href = 'https://calendar.google.com/calendar/render?cid=' + encodeURIComponent('webcal://' + path);
+      url.value = 'https://' + path; copy.textContent = 'Kopieren';
+    }
+    sel.addEventListener('change', set); set();
+    copy.addEventListener('click', function () {
+      url.select();
+      var ok = function () { copy.textContent = 'Kopiert'; };
+      if (navigator.clipboard) navigator.clipboard.writeText(url.value).then(ok, function () { if (document.execCommand('copy')) ok(); });
+      else if (document.execCommand('copy')) ok();
+    });
+  }
+
   /* ---------- Bereich #statistik ---------- */
   function formBoard(root) {
     var hot = S.players.filter(function (p) { return p.hot; }).sort(function (a, b) {
@@ -138,7 +189,7 @@
     var ps = S.players.filter(function (p) { return p.byTeam[id]; }).sort(function (a, b) { return b.byTeam[id][0] - a.byTeam[id][0] || a.byTeam[id][1] - b.byTeam[id][1]; });
     var tabs = [['Tabelle', table(id)],
       ['Spieler', ps.length ? '<ul class="plain-list">' + ps.map(function (p) { return '<li><button data-player="' + esc(p.name) + '">' + esc(p.name) + '</button><b>' + p.byTeam[id].join(':') + '</b></li>'; }).join('') + '</ul><p class="source-note">Einzelbilanz in dieser Mannschaft. Name antippen für das Profil.</p>' : ''],
-      ['Ergebnisse', (S.teams[id] || []).length ? '<ul class="plain-list">' + S.teams[id].slice().reverse().map(function (g) { return '<li><span><time datetime="' + g.d + '">' + day(g.d) + '</time> ' + (g.home ? 'gegen ' : 'bei ') + esc(g.opp) + '</span><span class="wdl"><b>' + esc(g.score) + '</b><i class="' + g.r + '"><span class="sr-only">' + RES[g.r] + '</span><span aria-hidden="true">' + g.r + '</span></i></span></li>'; }).join('') + '</ul><p class="source-note">Ergebnisse in der Form Heim:Gast.</p>' : ''],
+      ['Spiele', nextGame(id) + ((S.teams[id] || []).length ? '<h3 class="roster-heading">Ergebnisse</h3><ul class="plain-list">' + S.teams[id].slice().reverse().map(function (g) { return '<li><span><time datetime="' + g.d + '">' + day(g.d) + '</time> ' + (g.home ? 'gegen ' : 'bei ') + esc(g.opp) + '</span><span class="wdl"><b>' + esc(g.score) + '</b><i class="' + g.r + '"><span class="sr-only">' + RES[g.r] + '</span><span aria-hidden="true">' + g.r + '</span></i></span></li>'; }).join('') + '</ul><p class="source-note">Ergebnisse in der Form Heim:Gast.</p>' : '')],
       ['Aufstellung', null]].filter(function (t) { return t[1] !== ''; });
     var bar = document.createElement('div'); bar.className = 'dialog-tabs'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Ansicht');
     var panes = tabs.map(function (t) {
@@ -155,6 +206,11 @@
     function pick(i) { panes.forEach(function (p, k) { p.hidden = k !== i; }); $$('button', bar).forEach(function (b, k) { b.setAttribute('aria-pressed', String(k === i)); }); }
     pick(0);
   };
+  function nextGame(id) {
+    var f = upcoming(id)[0]; if (!f) return '';
+    return '<h3 class="roster-heading">Nächstes Spiel · ' + esc(f.day + ', ' + day(f.date)) + ' · ' + esc(f.time) + ' Uhr · ' + (f.home ? 'zu Hause' : 'auswärts') + '</h3>' + duel(f) +
+      '<p><button type="button" class="text-link cal-open" data-calendar="' + id + '">Termine in den Kalender</button></p>';
+  }
   function teamRows() {
     $$('.team-row[data-team]').forEach(function (b) {
       var badge = $('.team-standing', b);
@@ -198,8 +254,10 @@
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-player]');
     if (b) profile(b.dataset.player);
+    var c = e.target.closest && e.target.closest('[data-calendar]');
+    if (c) calendar(c.dataset.calendar || $('#match-team').value);
   });
   document.addEventListener('DOMContentLoaded', function () {
-    [board, teamRows, reports].forEach(function (fn) { try { fn(); } catch (e) { console.warn(fn.name, e); } });
+    [board, teamRows, reports, homeDuel].forEach(function (fn) { try { fn(); } catch (e) { console.warn(fn.name, e); } });
   });
 })();
