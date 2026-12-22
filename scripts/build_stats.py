@@ -1,6 +1,7 @@
 """Berechnet aus clicktt/reports/*.json und clicktt/tables.json alle Statistiken der Website
 und schreibt sie als clicktt/stats.js (window.GSC_STATS). Kein Netzzugriff.
-Einzel- und Doppelstatistiken: nur Erwachsenen-Spielbetrieb, kampflose Spiele zählen nicht."""
+Einzel- und Doppelstatistiken: nur Erwachsenen-Spielbetrieb, kampflose Spiele zählen nicht.
+Negative Bilanzen (mehr Niederlagen als Siege) werden nicht veröffentlicht – weder Spieler noch Doppel."""
 import json, glob, os
 from datetime import date
 
@@ -79,7 +80,7 @@ def build(reports, tables):
         five = [g for g in gs if g["s"] in ("3:2", "2:3")]
         last = gs[-FORM_N:]
         partners = sorted(({"with": next(n for n in d["names"] if n != name), "w": d["w"], "l": d["l"]}
-                           for d in doubles.values() if name in d["names"]), key=lambda p: (-(p["w"] + p["l"]), p["with"]))
+                           for d in doubles.values() if name in d["names"] and d["w"] >= d["l"]), key=lambda p: (-(p["w"] + p["l"]), p["with"]))
         out.append({"name": name, "teams": sorted(by_team, key=lambda t: -by_team[t]),
                     "w": sum(g["w"] for g in gs), "l": sum(not g["w"] for g in gs),
                     "sw": sum(int(g["s"][0]) for g in gs), "sl": sum(int(g["s"][2]) for g in gs),
@@ -89,17 +90,22 @@ def build(reports, tables):
                     "form": "".join(str(g["w"]) for g in last),
                     "formSets": sum(int(g["s"][0]) - int(g["s"][2]) for g in last),
                     "partners": partners,
-                    "byTeam": {t: [sum(g["w"] for g in gs if g["t"] == t), sum(not g["w"] for g in gs if g["t"] == t)] for t in by_team},
+                    "byTeam": {t: [sum(g["w"] for g in gs if g["t"] == t), sum(not g["w"] for g in gs if g["t"] == t)] for t in by_team
+                               if 2 * sum(g["w"] for g in gs if g["t"] == t) >= by_team[t]},
                     "games": [{k: g[k] for k in ("d", "t", "opp", "s", "w")} for g in gs]})
     out.sort(key=lambda p: (-p["w"], p["l"], -(p["sw"] - p["sl"]), p["name"]))
-    dbl = sorted((d for d in doubles.values() if d["w"] + d["l"] >= DOUBLES_MIN),
+    dbl = sorted((d for d in doubles.values() if d["w"] + d["l"] >= DOUBLES_MIN and d["w"] >= d["l"]),
                  key=lambda d: (-d["w"], d["l"], -(d["sw"] - d["sl"]), d["names"]))
+    form = sorted((p for p in out if p["hot"] and 2 * p["form"].count("1") >= len(p["form"])),
+                  key=lambda p: (-p["form"].count("1") / len(p["form"]), -p["formSets"]))[:5]
+    form = [{**{k: p[k] for k in ("name", "teams", "form")}, "profile": p["w"] >= p["l"]} for p in form]
+    shown = [p for p in out if p["w"] >= p["l"]]
     def top(key, minimum=1):
         m = max((p[key] for p in out), default=0)
         return {"value": m, "names": [p["name"] for p in out if p[key] == m]} if m >= minimum else None
     adult = [r for r in reports if r["team"] != "U19"]
     return {"latest": latest, "tables": tables, "teams": teams, "results": results, "flows": flows,
-            "players": out, "doubles": dbl,
+            "form": form, "players": shown, "doubles": dbl,
             "records": {"streak": top("best", 2), "five": top("fw", 2), "back": top("back"), "set": longest_set, "match": longest_match},
             "totals": {"matches": len(adult), "singles": singles_n, "sets": sets_n, "balls": balls, "players": len(out)}}
 
