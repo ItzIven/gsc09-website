@@ -68,6 +68,22 @@ dialog .balls i.w{background:var(--forest);border-color:var(--forest)}
 .totals b{font-family:var(--display);font-weight:400;font-size:24px;color:var(--cream);font-variant-numeric:tabular-nums}
 .stats-section .source-note{color:#a9bda8;margin-top:26px;max-width:720px}
 
+/* Porträts */
+.head{width:44px;height:44px;border-radius:50%;overflow:hidden;display:grid;place-items:center;flex:none;background:#2c6b51;color:#dfe9dd;font-size:13px;font-weight:700;line-height:1}
+.head img{width:100%;height:100%}
+.heads{display:flex}.heads .head+.head{margin-left:-14px;box-shadow:0 0 0 3px var(--dark)}
+.form-list button{grid-template-columns:26px 44px 1fr auto 58px}
+#singles-list li>*{grid-template-columns:26px 44px 1fr 72px}
+#doubles-list li>*{grid-template-columns:26px 74px 1fr 72px}
+.form-lead{position:relative;overflow:hidden}
+.form-lead>span{position:relative;z-index:1}
+.form-lead:has(.portrait) .form-lead__name{max-width:54%}
+.form-lead .portrait{position:absolute;right:-2%;bottom:0;height:92%;width:auto;max-width:none}
+.profile-top.has-portrait{position:relative;min-height:150px;padding-right:180px;margin-top:44px;flex-wrap:wrap;align-content:center;gap:4px 22px}
+.profile-top .portrait{position:absolute;right:14px;bottom:0;height:190px;width:auto;max-width:none}
+.plain-list button .head{display:inline-grid;vertical-align:middle;margin-right:12px;width:36px;height:36px;font-size:11px}
+.plain-list button:has(.head){text-decoration:none}.plain-list button:has(.head):hover span:not(.head){text-decoration:underline}
+
 /* Mannschaftsform S/U/N */
 .wdl{display:inline-flex;gap:4px;align-items:center}
 .wdl i{width:22px;height:22px;display:inline-grid;place-items:center;font-style:normal;font-size:11px;font-weight:700;line-height:1;flex:none}
@@ -238,9 +254,11 @@ dialog .source-note{font-size:12px}
   .stats-section .section-head{flex-direction:column;align-items:flex-start}
   .form-lead{padding:28px 24px}.form-list{padding:8px 20px}
   .form-lead__score b{font-size:140px}
-  .form-list button{grid-template-columns:20px 1fr auto;gap:4px 12px}
-  .form-list .balls{grid-column:2;grid-row:2}.form-list .balls i{width:12px;height:12px}
-  .form-list .val{grid-column:3;grid-row:1/3}
+  .form-list button{grid-template-columns:18px 40px 1fr auto;gap:4px 12px}.form-list .head{width:40px;height:40px;grid-row:1/3;grid-column:2}.form-list .pos{grid-row:1/3}.form-list .who{grid-column:3}
+  #singles-list li>*{grid-template-columns:18px 40px 1fr auto;gap:12px}#doubles-list li>*{grid-template-columns:18px 62px 1fr auto;gap:12px}.rank-list .head{width:40px;height:40px}.heads .head+.head{margin-left:-18px}
+  .form-lead .portrait{height:60%;right:-7%}.form-lead .balls{gap:4px}.form-lead .balls i{width:14px;height:14px}.profile-top.has-portrait{padding-right:130px}.profile-top .portrait{height:165px;right:2px}
+  .form-list .balls{grid-column:3;grid-row:2}.form-list .balls i{width:12px;height:12px}
+  .form-list .val{grid-column:4;grid-row:1/3}
   .records dd b{font-size:38px}
   .stat-cols{margin-top:48px}
   .profile-stats{grid-template-columns:1fr 1fr}
@@ -248,4 +266,26 @@ dialog .source-note{font-size:12px}
   .league th:nth-child(5),.league td:nth-child(5){display:none}
   .flow{padding:16px 14px 12px;margin-inline:-6px}
   .flow circle{r:9px}.flow polyline{stroke-width:4}
+}
+
+/* ---------- Feinschliff Handy ---------- */
+.footer-main button,.footer-main a:not(.brand),.footer-bottom a{padding-block:8px!important}
+.next-match__teams{min-height:1.05em}
+@media(max-width:850px){
+  /* Nichts unter 11px */
+  .hero .eyebrow,main .eyebrow,main .section-head .eyebrow,main .eyebrow span,footer .footer-main button[data-impressum],.site-header .brand>span>span,footer .brand>span>span,.partners .eyebrow,.join-details .eyebrow,.archive-content .eyebrow,.list-caption,.image-label,.photo-credit,.hero-bottom,.brand>span>span,
+  .report-score-card>span,.current-news .news-index,.current-news .news-index>span,.match-report summary small,.match-date span,.match-pair small,.match-note,.source-note,
+  .team-standing,.team-row small,.team-photo figcaption span,.coaches dt,.youth-time>span,.schedule-head>span,.sponsor-role,.contact-role,.countdown dt,.about-tags span,
+  .footer-main,.footer-main a,.footer-main button,.footer-main>span,.footer-bottom,.footer-bottom a,.next-match__today,.document-link span,.venue-tag,.club-strip>div>span{font-size:11px}
+  .eyebrow,.brand>span>span,.hero-bottom{letter-spacing:.8px}
+  .hero .eyebrow{max-width:none}
+}
+@media(max-width:600px){
+  /* Ergebniskarten zum Wischen statt sechs Karten untereinander */
+  .news-grid.current-news{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 14px;scroll-padding-inline:20px;scrollbar-width:thin;scrollbar-color:#8ba18f transparent}
+  .current-news .news-item{flex:0 0 82%;scroll-snap-align:start}
+  .current-news .report-score-card{margin-bottom:12px;flex:1;aspect-ratio:auto;min-height:400px}
+  .current-news .report-score-card~h3,.current-news .report-score-card~.text-link{display:none}
+  .current-news .news-index{margin-bottom:0}
+  .current-news .report-score-card~.news-index>span{display:none}
 }

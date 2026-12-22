@@ -1,0 +1,44 @@
+{
+ "name": "GSC 09 Tischtennis",
+ "short_name": "GSC 09",
+ "description": "Ergebnisse, Tabellen, Statistiken und Termine der Tischtennis-Abteilung des Güstrower SC 09",
+ "lang": "de",
+ "id": "/",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#f7f7ef",
+ "theme_color": "#123e30",
+ "icons": [
+  {
+   "src": "assets/app-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/app-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/app-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Spielplan",
+   "url": "/#spiele"
+  },
+  {
+   "name": "Statistik",
+   "url": "/#statistik"
+  },
+  {
+   "name": "Mannschaften",
+   "url": "/#mannschaften"
+  }
+ ]
+}
