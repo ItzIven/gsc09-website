@@ -318,3 +318,22 @@ dialog .source-note{font-size:12px}
   .current-news .news-index{margin-bottom:0}
   .current-news .report-score-card~.news-index>span{display:none}
 }
+
+/* Vorschau auf ein Turnier (#lem-2027), blendet sich nach data-bis aus */
+.event-news{background:var(--forest);color:#fff;margin-top:72px;overflow:hidden}
+.event-news[hidden]{display:none}
+.event-news .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:end}
+.event-news__text{padding-block:56px}
+.event-news .eyebrow,.event-news .text-link{color:var(--yellow)}
+.event-news h2{font-size:clamp(42px,5vw,72px);color:#fff}
+.event-news__text>p:not(.eyebrow){font-size:18px;line-height:1.6;max-width:540px;margin:20px 0}
+.event-news dl{margin:0;max-width:540px;border-top:1px solid rgba(255,255,255,.25)}
+.event-news dl div{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.event-news dt{font-size:16px}.event-news dd{margin:0;font-weight:700;font-size:18px;line-height:1.5}
+.event-news__team{list-style:none;margin:0;padding:40px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;align-self:end}
+.event-news__team li{display:flex;flex-direction:column;justify-content:flex-end;text-align:center}
+.event-news__team img{display:block;width:100%;height:auto}
+.event-news__team strong{background:var(--yellow);color:var(--forest);font-size:15px;line-height:1.25;padding:10px 4px;margin-inline:-4px}
+@media(max-width:1000px){.event-news .wrap{grid-template-columns:1fr;gap:0}.event-news__text{padding-bottom:0}}
+@media(max-width:600px){.event-news{margin-top:48px}.event-news__text{padding-top:40px}.event-news__team{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:28px;row-gap:20px}.event-news dl div{grid-template-columns:116px 1fr;gap:12px}}
+@media(min-width:1001px){.event-news__team{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px;width:100%;max-width:500px;justify-self:end}}

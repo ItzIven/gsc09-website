@@ -64,6 +64,7 @@ V `5. MANNSCHAFT · 3. KREISKLASSE` · U19 `NACHWUCHS · LANDESLIGA JUNGEN 19 WE
   Breite/Höhe angeben, Bild als .webp nach `assets/`). Neue Alben erscheinen automatisch als Reiter.
   Zu jedem Galeriebild gehört eine kleine Fassung `<name>-900.webp` (900 px breit), sonst bleibt die Vorschau leer.
 - **Große News** (`#top-news` unter dem Kopfbild): nur für besondere Meldungen, auf Zuruf von Iven austauschen. Nach `data-bis` blendet sie sich selbst aus.
+- **Turniervorschau** (`#lem-2027`, Klasse `event-news`): Ankündigung mit Porträts, Paarungen, Termin und Ort. Jede `<section data-bis="JJJJ-MM-TT">` blendet sich nach diesem Tag selbst aus.
 - **App**: `manifest.webmanifest` und `assets/app-*.png` (Symbol auf dem Startbildschirm), Anleitung über „Als App nutzen“ im Fuß.
 - **Probetraining** (`#probetraining`): öffnet eine vorausgefüllte E-Mail an Matthias, speichert keine Daten.
 - **Impressum**: `<template id="impressum-template">` in `index.html`.

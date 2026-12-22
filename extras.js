@@ -206,8 +206,9 @@
 
   /* ---------- Große News unter dem Kopfbild: verschwindet nach dem Datum in data-bis ---------- */
   function topNews() {
-    var n = document.getElementById('top-news');
-    if (n && n.dataset.bis && new Date() > new Date(n.dataset.bis + 'T23:59:59')) n.hidden = true;
+    document.querySelectorAll('section[data-bis]').forEach(function (n) {
+      if (new Date() > new Date(n.dataset.bis + 'T23:59:59')) n.hidden = true;
+    });
   }
 
   /* ---------- Website als App auf dem Startbildschirm ---------- */
