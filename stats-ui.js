@@ -185,6 +185,8 @@
       });
       if (r.open) r.dispatchEvent(new Event('toggle'));
     });
+    // Umbruchstelle nach dem Schrägstrich, z. B. Lalendorf/Wattmannshagen
+    $$('.news-item h3, .report-score-card > b').forEach(function (h) { h.innerHTML = h.innerHTML.replace(/([a-zäöüß])\/(?=[A-ZÄÖÜ])/g, '$1/<wbr>'); });
     $$('a.report-score-card').forEach(function (a) {
       var rep = document.getElementById((a.getAttribute('href') || '').slice(1)), res = rep && S.results[meetingOf(rep)];
       if (!res) return;

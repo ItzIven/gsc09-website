@@ -135,6 +135,10 @@ dialog .source-note{font-size:12px}
 .report-score-card.is-U{background:var(--green);color:#fff}
 .report-score-card.is-U:hover{background:#2b7a59}
 
+/* Lange Vereinsnamen sprengen das Raster nicht mehr */
+.news-grid>*{min-width:0}
+.news-item h3,.report-score-card>b{overflow-wrap:anywhere}
+
 /* Ball im Kopfbereich */
 .hero-copy h1{position:relative;z-index:2}
 .hero-ball{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 12%,#fff8cf 45%,#f2d549);margin-left:.05em;cursor:pointer;position:relative}
