@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GSC 09 Tischtennis//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GSC 09 Tischtennis · Nachwuchs U19
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4016bd09ac6f202049bf@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261030T183000
+DTEND;TZID=Europe/Berlin:20261030T203000
+SUMMARY:Güstrower SC – Mecklenburger Stiere Schwerin 8:2
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nErgebnis 8:2 (Hei
+ m:Gast)\nverlegt\, ursprünglicher Termin: So. 20.09.2026 10:00\nhttps:/
+ /www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:f9b1eb81a45c38ef0214@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261121T100000
+DTEND;TZID=Europe/Berlin:20261121T120000
+SUMMARY:TTC Grün-Weiß Waren – Güstrower SC 5:5
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nErgebnis 5:5 (Hei
+ m:Gast)\nverlegt\, ursprünglicher Termin: So. 11.10.2026 10:00\nhttps:/
+ /www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:3ead0415c5c400d0ee01@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261204T170000
+DTEND;TZID=Europe/Berlin:20261204T190000
+SUMMARY:Post SV Wismar – Güstrower SC 5:5
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nErgebnis 5:5 (Hei
+ m:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:0409e4ae58ff6f44e271@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261206T100000
+DTEND;TZID=Europe/Berlin:20261206T120000
+SUMMARY:SC Parchim – Güstrower SC 5:5
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nErgebnis 5:5 (Hei
+ m:Gast)\nHeimrecht getauscht\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:02543cd3da3b641ca012@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270117T100000
+DTEND;TZID=Europe/Berlin:20270117T120000
+SUMMARY:Güstrower SC – TTC Grün-Weiß Waren
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nhttps://www.gsc09
+ tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:21b0ed36a5ee0fea0175@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270124T100000
+DTEND;TZID=Europe/Berlin:20270124T120000
+SUMMARY:Mecklenburger Stiere Schwerin – Güstrower SC
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nhttps://www.gsc09
+ tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:3f9fde3ba28032a6a908@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270321T100000
+DTEND;TZID=Europe/Berlin:20270321T120000
+SUMMARY:Güstrower SC – Post SV Wismar
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nhttps://www.gsc09
+ tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:920386e27b93142345e8@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270411T100000
+DTEND;TZID=Europe/Berlin:20270411T120000
+SUMMARY:Güstrower SC – SC Parchim
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nhttps://www.gsc09
+ tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+END:VCALENDAR

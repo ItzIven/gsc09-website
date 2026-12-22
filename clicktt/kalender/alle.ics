@@ -1,0 +1,919 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GSC 09 Tischtennis//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GSC 09 Tischtennis
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9d21e641600019535a0d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260831T190000
+DTEND;TZID=Europe/Berlin:20260831T220000
+SUMMARY:Güstrower SC IV – SV Aufbau Liessow/Diekhof II 5:10
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 5:10
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:eee0f315709d2d0e019b@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260904T190000
+DTEND;TZID=Europe/Berlin:20260904T220000
+SUMMARY:Güstrower SC II – Güstrower SC III 10:5
+DESCRIPTION:2. Mannschaft / 3. Mannschaft · Bezirksklasse Herren Nordost
+  1\nErgebnis 10:5 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:ce40536bdaaad6b4d127@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260904T190000
+DTEND;TZID=Europe/Berlin:20260904T220000
+SUMMARY:KSG Lalendorf/Wattmannshagen V – Güstrower SC V 6:10
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 6:10 (Heim:G
+ ast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:935a2c3136ffae02582d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260911T190000
+DTEND;TZID=Europe/Berlin:20260911T220000
+SUMMARY:Güstrower SC III – KSG Lalendorf/Wattmannshagen 8:10
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 8:1
+ 0 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:a7f31e0983ea02bcbf2d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260914T190000
+DTEND;TZID=Europe/Berlin:20260914T220000
+SUMMARY:Güstrower SC V – TTV Laage III 10:2
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 10:2 (Heim:G
+ ast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:6702fea2319d7b0878ec@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260915T190000
+DTEND;TZID=Europe/Berlin:20260915T220000
+SUMMARY:SV Aufbau Liessow/Diekhof – Güstrower SC III 10:2
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 10:
+ 2 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:637b9013c0b850e3c88f@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260915T190000
+DTEND;TZID=Europe/Berlin:20260915T220000
+SUMMARY:TTV Teterow – Güstrower SC IV 3:10
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 3:10
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:5a128a2392564fc864f8@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260918T190000
+DTEND;TZID=Europe/Berlin:20260918T220000
+SUMMARY:Güstrower SC II – TTC Kröpelin III 9:9
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 9:9
+  (Heim:Gast)\nverlegt\, ursprünglicher Termin: Mi. 16.09.2026 19:00\nht
+ tps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:a5c7fbd8cb065bf75363@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260926T100000
+DTEND;TZID=Europe/Berlin:20260926T140000
+SUMMARY:SC Parchim III – Güstrower SC 9:9
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 9:9 (He
+ im:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:e3d1fae5cd97c0b41758@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260928T190000
+DTEND;TZID=Europe/Berlin:20260928T220000
+SUMMARY:Güstrower SC IV – SV Empor Kühlungsborn 10:4
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 10:4
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:0f6dbcf8edb6829f2d08@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261001T190000
+DTEND;TZID=Europe/Berlin:20261001T220000
+SUMMARY:Schwaaner SV – Güstrower SC II 3:10
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 3:1
+ 0 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:0b414fc254ad83030c2d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261002T191500
+DTEND;TZID=Europe/Berlin:20261002T221500
+SUMMARY:Schwaaner SV IV – Güstrower SC V 3:10
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 3:10 (Heim:G
+ ast)\nverlegt\, ursprünglicher Termin: Fr. 02.10.2026 19:00\nhttps://ww
+ w.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:1fa0abc997bdde9cc158@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261003T100000
+DTEND;TZID=Europe/Berlin:20261003T140000
+SUMMARY:Güstrower SC – TTC Kröpelin 8:10
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 8:10 (H
+ eim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:a1c83e887a0044e209eb@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261007T190000
+DTEND;TZID=Europe/Berlin:20261007T220000
+SUMMARY:SSV Satow III – Güstrower SC V 10:0
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 10:0 (Heim:G
+ ast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:b1c22dd01c15bba0b2ba@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261009T190000
+DTEND;TZID=Europe/Berlin:20261009T220000
+SUMMARY:Güstrower SC III – KV Lohmen 10:3
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 10:
+ 3 (Heim:Gast)\nverlegt\, ursprünglicher Termin: Fr. 02.10.2026 19:00\nh
+ ttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:e956f01bf61fdccb0618@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261011T100000
+DTEND;TZID=Europe/Berlin:20261011T140000
+SUMMARY:TSV Rostock Süd V – Güstrower SC 9:9
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 9:9 (He
+ im:Gast)\nHeimrecht getauscht/verlegt\, ursprünglicher Termin: Sa. 10.1
+ 0.2026 10:00\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:3ec6570899b46c88d45f@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261012T190000
+DTEND;TZID=Europe/Berlin:20261012T220000
+SUMMARY:FSV Rühn III – Güstrower SC IV 1:10
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 1:10
+  (Heim:Gast)\nverlegt auf unbestimmten Termin\nhttps://www.gsc09tischten
+ nis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:e88444043d8703982f51@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261017T100000
+DTEND;TZID=Europe/Berlin:20261017T140000
+SUMMARY:SV Hafen Rostock – Güstrower SC 10:2
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 10:2 (H
+ eim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:53e2d8e112ad35c9a662@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261022T190000
+DTEND;TZID=Europe/Berlin:20261022T220000
+SUMMARY:Gülzower SV – Güstrower SC II 10:5
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 10:
+ 5 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:15a4c93ff6d3449773b1@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261026T190000
+DTEND;TZID=Europe/Berlin:20261026T220000
+SUMMARY:Güstrower SC IV – TTV Laage 9:9
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 9:9 
+ (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:4016bd09ac6f202049bf@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261030T183000
+DTEND;TZID=Europe/Berlin:20261030T203000
+SUMMARY:Güstrower SC – Mecklenburger Stiere Schwerin 8:2
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nErgebnis 8:2 (Hei
+ m:Gast)\nverlegt\, ursprünglicher Termin: So. 20.09.2026 10:00\nhttps:/
+ /www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:e0547221113dadc8c531@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261030T190000
+DTEND;TZID=Europe/Berlin:20261030T220000
+SUMMARY:Güstrower SC III – TSG Neubukow 9:9
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 9:9
+  (Heim:Gast)\nverlegt\, ursprünglicher Termin: Fr. 16.10.2026 19:00\nht
+ tps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:f1c39aacb27765c9c099@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261031T100000
+DTEND;TZID=Europe/Berlin:20261031T140000
+SUMMARY:Güstrower SC – SV Nord-West Rostock 8:10
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 8:10 (H
+ eim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:aa2023132d13dbcb51cd@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261102T191000
+DTEND;TZID=Europe/Berlin:20261102T221000
+SUMMARY:Güstrower SC V – TTV Teterow IV 4:10
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 4:10 (Heim:G
+ ast)\nverlegt\, ursprünglicher Termin: Mo. 02.11.2026 19:00\nhttps://ww
+ w.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:ac587048caf5a18fd373@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261104T190000
+DTEND;TZID=Europe/Berlin:20261104T220000
+SUMMARY:SSV Satow – Güstrower SC IV 10:2
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 10:2
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b0d7d14e29577fb9d4a@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261106T190000
+DTEND;TZID=Europe/Berlin:20261106T220000
+SUMMARY:Güstrower SC II – TSG Neubukow 10:5
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 10:
+ 5 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:5dbf713490161d0dfc22@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261107T100000
+DTEND;TZID=Europe/Berlin:20261107T140000
+SUMMARY:Güstrower SC – FSV Rühn 10:3
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 10:3 (H
+ eim:Gast)\nHeimrecht getauscht\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:cacd4e18caa8a27809d7@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261114T100000
+DTEND;TZID=Europe/Berlin:20261114T140000
+SUMMARY:TTC Schwerin – Güstrower SC 2:10
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 2:10 (H
+ eim:Gast)\nHeimrecht getauscht\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:692e7aae6c59a10c8d13@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261116T190000
+DTEND;TZID=Europe/Berlin:20261116T220000
+SUMMARY:Güstrower SC V – Gnoiener SV IV 10:5
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 10:5 (Heim:G
+ ast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:9f798168b7254bc74368@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261120T190000
+DTEND;TZID=Europe/Berlin:20261120T220000
+SUMMARY:Güstrower SC III – TTC Kröpelin III 10:7
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 10:
+ 7 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:17174768afada97ea09a@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261120T190000
+DTEND;TZID=Europe/Berlin:20261120T220000
+SUMMARY:KSG Lalendorf/Wattmannshagen – Güstrower SC II 9:9
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 9:9
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:f9b1eb81a45c38ef0214@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261121T100000
+DTEND;TZID=Europe/Berlin:20261121T120000
+SUMMARY:TTC Grün-Weiß Waren – Güstrower SC 5:5
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nErgebnis 5:5 (Hei
+ m:Gast)\nverlegt\, ursprünglicher Termin: So. 11.10.2026 10:00\nhttps:/
+ /www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:46023c48c2d4907dabc1@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261123T190000
+DTEND;TZID=Europe/Berlin:20261123T220000
+SUMMARY:Güstrower SC IV – TSV Einheit Tessin 6:10
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 6:10
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:e209f42c37a78084740a@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261129T100000
+DTEND;TZID=Europe/Berlin:20261129T140000
+SUMMARY:Post SV Wismar II – Güstrower SC 9:9
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 9:9 (He
+ im:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:96d52fc2ae1b15b3b80d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261130T190000
+DTEND;TZID=Europe/Berlin:20261130T220000
+SUMMARY:Güstrower SC V – TSG Neubukow II 1:10
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nErgebnis 1:10 (Heim:G
+ ast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:cf62664480ff7b895396@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261203T190000
+DTEND;TZID=Europe/Berlin:20261203T220000
+SUMMARY:Schwaaner SV – Güstrower SC III 10:7
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 10:
+ 7 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:3ead0415c5c400d0ee01@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261204T170000
+DTEND;TZID=Europe/Berlin:20261204T190000
+SUMMARY:Post SV Wismar – Güstrower SC 5:5
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nErgebnis 5:5 (Hei
+ m:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:f1273e37b6a86012eb10@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261204T190000
+DTEND;TZID=Europe/Berlin:20261204T220000
+SUMMARY:Güstrower SC II – SV Aufbau Liessow/Diekhof 10:5
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 10:
+ 5 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:1635bb7dcb972d52a1c4@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261205T100000
+DTEND;TZID=Europe/Berlin:20261205T140000
+SUMMARY:Güstrower SC – SV Hafen Rostock II 8:10
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 8:10 (H
+ eim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:0409e4ae58ff6f44e271@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261206T100000
+DTEND;TZID=Europe/Berlin:20261206T120000
+SUMMARY:SC Parchim – Güstrower SC 5:5
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nErgebnis 5:5 (Hei
+ m:Gast)\nHeimrecht getauscht\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:b569247a3f2b157f115a@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T190000
+DTEND;TZID=Europe/Berlin:20261211T220000
+SUMMARY:Güstrower SC III – Gülzower SV 6:10
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 6:1
+ 0 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:5a4ed86b9a6938bf7ed1@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T190000
+DTEND;TZID=Europe/Berlin:20261211T220000
+SUMMARY:KSG Lalendorf/Wattmannshagen II – Güstrower SC IV 10:1
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nErgebnis 10:1
+  (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba10f390aa04456cef2d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T100000
+DTEND;TZID=Europe/Berlin:20261213T140000
+SUMMARY:SV Nord-West Rostock II – Güstrower SC 9:9
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 9:9 (He
+ im:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:d6f9d01fb8e78760ebf7@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261221T190000
+DTEND;TZID=Europe/Berlin:20261221T220000
+SUMMARY:KV Lohmen – Güstrower SC II 4:10
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nErgebnis 4:1
+ 0 (Heim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:6f246d311f0e06d18cc7@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270105T190000
+DTEND;TZID=Europe/Berlin:20270105T220000
+SUMMARY:SV Aufbau Liessow/Diekhof II – Güstrower SC IV
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:523f8c4715d38e539a7d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270108T190000
+DTEND;TZID=Europe/Berlin:20270108T220000
+SUMMARY:Güstrower SC III – Güstrower SC II
+DESCRIPTION:3. Mannschaft / 2. Mannschaft · Bezirksklasse Herren Nordost
+  1\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:10509b85b349ee60014c@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270111T190000
+DTEND;TZID=Europe/Berlin:20270111T220000
+SUMMARY:Güstrower SC V – KSG Lalendorf/Wattmannshagen V
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:ffaa6930a86d111150e8@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270115T190000
+DTEND;TZID=Europe/Berlin:20270115T220000
+SUMMARY:KSG Lalendorf/Wattmannshagen – Güstrower SC III
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:02543cd3da3b641ca012@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270117T100000
+DTEND;TZID=Europe/Berlin:20270117T120000
+SUMMARY:Güstrower SC – TTC Grün-Weiß Waren
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nhttps://www.gsc09
+ tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:42ab4d859ef61e192a4d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270118T190000
+DTEND;TZID=Europe/Berlin:20270118T220000
+SUMMARY:Güstrower SC IV – TTV Teterow
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:6c320021c35ee302b713@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270120T190000
+DTEND;TZID=Europe/Berlin:20270120T220000
+SUMMARY:TTC Kröpelin III – Güstrower SC II
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:23f1fb1fbe74ff6927cc@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270120T190000
+DTEND;TZID=Europe/Berlin:20270120T220000
+SUMMARY:TTV Laage III – Güstrower SC V
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:b2def142e5dbe421d0b2@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270122T190000
+DTEND;TZID=Europe/Berlin:20270122T220000
+SUMMARY:Güstrower SC III – SV Aufbau Liessow/Diekhof
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:edd7b1aec8ea99b84198@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270123T100000
+DTEND;TZID=Europe/Berlin:20270123T140000
+SUMMARY:Güstrower SC – SC Parchim III
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:21b0ed36a5ee0fea0175@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270124T100000
+DTEND;TZID=Europe/Berlin:20270124T120000
+SUMMARY:Mecklenburger Stiere Schwerin – Güstrower SC
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nhttps://www.gsc09
+ tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:b408800cac572cdd348f@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270125T190000
+DTEND;TZID=Europe/Berlin:20270125T220000
+SUMMARY:Güstrower SC V – Schwaaner SV IV
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:32ca8279266518063bac@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270125T190000
+DTEND;TZID=Europe/Berlin:20270125T220000
+SUMMARY:SV Empor Kühlungsborn – Güstrower SC IV
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:62795fac936c31d31d8b@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270127T190000
+DTEND;TZID=Europe/Berlin:20270127T220000
+SUMMARY:KV Lohmen – Güstrower SC III
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:64f7fcb788ee2a9cb1d0@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270129T190000
+DTEND;TZID=Europe/Berlin:20270129T220000
+SUMMARY:Güstrower SC II – Schwaaner SV
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:ab2864aca91832f550ff@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270201T190000
+DTEND;TZID=Europe/Berlin:20270201T220000
+SUMMARY:Güstrower SC IV – FSV Rühn III
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:3cfda93e42bf72fd4f0e@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270204T190000
+DTEND;TZID=Europe/Berlin:20270204T220000
+SUMMARY:TSG Neubukow – Güstrower SC III
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:5e292106f87b411ceb90@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270205T190000
+DTEND;TZID=Europe/Berlin:20270205T220000
+SUMMARY:Güstrower SC II – Gülzower SV
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:48dd4ea82e1a1e397693@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270207T100000
+DTEND;TZID=Europe/Berlin:20270207T140000
+SUMMARY:TTC Kröpelin – Güstrower SC
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:158e22504c039828c7ea@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270221T100000
+DTEND;TZID=Europe/Berlin:20270221T140000
+SUMMARY:Güstrower SC – TSV Rostock Süd V
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nHeimrecht getaus
+ cht\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:1c68fc0844a5e342b0fe@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270222T190000
+DTEND;TZID=Europe/Berlin:20270222T220000
+SUMMARY:Güstrower SC V – SSV Satow III
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:67b5d97ca8516ba725f5@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270224T190000
+DTEND;TZID=Europe/Berlin:20270224T220000
+SUMMARY:TTV Laage – Güstrower SC IV
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:da9e3cdf23f155d28d77@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270225T190000
+DTEND;TZID=Europe/Berlin:20270225T220000
+SUMMARY:TSG Neubukow – Güstrower SC II
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:14e1074a0d5c85a7f305@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270227T100000
+DTEND;TZID=Europe/Berlin:20270227T140000
+SUMMARY:Güstrower SC – SV Hafen Rostock
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:6140af7010f4f25108e9@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270301T190000
+DTEND;TZID=Europe/Berlin:20270301T220000
+SUMMARY:Güstrower SC IV – SSV Satow
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:5831ff3df351b9e72e89@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270303T190000
+DTEND;TZID=Europe/Berlin:20270303T220000
+SUMMARY:TTC Kröpelin III – Güstrower SC III
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:b382c8865abe2f16d0bc@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270305T190000
+DTEND;TZID=Europe/Berlin:20270305T220000
+SUMMARY:Güstrower SC II – KSG Lalendorf/Wattmannshagen
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:4e068f744ec9529d9413@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270306T100000
+DTEND;TZID=Europe/Berlin:20270306T140000
+SUMMARY:SV Nord-West Rostock – Güstrower SC
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:555c5d0bde5c63f50a28@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270309T190000
+DTEND;TZID=Europe/Berlin:20270309T220000
+SUMMARY:SV Aufbau Liessow/Diekhof – Güstrower SC II
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:4f82b99d2b8835c7258c@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270309T190000
+DTEND;TZID=Europe/Berlin:20270309T220000
+SUMMARY:TTV Teterow IV – Güstrower SC V
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b51e04c8555744102e0@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270312T190000
+DTEND;TZID=Europe/Berlin:20270312T220000
+SUMMARY:Güstrower SC III – Schwaaner SV
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:4374351740c2a5e5728d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270312T193000
+DTEND;TZID=Europe/Berlin:20270312T223000
+SUMMARY:TSV Einheit Tessin – Güstrower SC IV
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nverlegt\, urs
+ prünglicher Termin: Fr. 12.03.2027 19:00\nhttps://www.gsc09tischtennis.
+ de/
+END:VEVENT
+BEGIN:VEVENT
+UID:f437de32ca74dd719357@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270313T100000
+DTEND;TZID=Europe/Berlin:20270313T140000
+SUMMARY:FSV Rühn – Güstrower SC
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nHeimrecht getaus
+ cht\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:b8e5c8437c2ee1639ba1@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270315T190000
+DTEND;TZID=Europe/Berlin:20270315T220000
+SUMMARY:Gnoiener SV IV – Güstrower SC V
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:e6ade2c7999d2d3f7af5@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270315T190000
+DTEND;TZID=Europe/Berlin:20270315T220000
+SUMMARY:Güstrower SC IV – KSG Lalendorf/Wattmannshagen II
+DESCRIPTION:4. Mannschaft · Kreisliga Herren Rostock Land\nhttps://www.g
+ sc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:fc789677e89f7b08fa18@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270318T190000
+DTEND;TZID=Europe/Berlin:20270318T220000
+SUMMARY:Gülzower SV – Güstrower SC III
+DESCRIPTION:3. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:7fc3ee016e7fba082786@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270319T190000
+DTEND;TZID=Europe/Berlin:20270319T220000
+SUMMARY:Güstrower SC II – KV Lohmen
+DESCRIPTION:2. Mannschaft · Bezirksklasse Herren Nordost 1\nhttps://www.
+ gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:19018f8ca432b9f42c52@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270320T100000
+DTEND;TZID=Europe/Berlin:20270320T140000
+SUMMARY:Güstrower SC – TTC Schwerin
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nHeimrecht getaus
+ cht\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:3f9fde3ba28032a6a908@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270321T100000
+DTEND;TZID=Europe/Berlin:20270321T120000
+SUMMARY:Güstrower SC – Post SV Wismar
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nhttps://www.gsc09
+ tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:1ab8de0222ab2d9aa13d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270408T190000
+DTEND;TZID=Europe/Berlin:20270408T220000
+SUMMARY:TSG Neubukow II – Güstrower SC V
+DESCRIPTION:5. Mannschaft · 3. Kreisklasse Herren\nhttps://www.gsc09tisc
+ htennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:503b8870100207096c02@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270410T100000
+DTEND;TZID=Europe/Berlin:20270410T140000
+SUMMARY:Güstrower SC – Post SV Wismar II
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:920386e27b93142345e8@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270411T100000
+DTEND;TZID=Europe/Berlin:20270411T120000
+SUMMARY:Güstrower SC – SC Parchim
+DESCRIPTION:Nachwuchs U19 · Landesliga Jungen 19 West\nhttps://www.gsc09
+ tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:2fb8d65da6149bcf7c0b@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270418T100000
+DTEND;TZID=Europe/Berlin:20270418T140000
+SUMMARY:SV Hafen Rostock II – Güstrower SC
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:da9d6ebd5866b3dad78f@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270424T100000
+DTEND;TZID=Europe/Berlin:20270424T140000
+SUMMARY:Güstrower SC – SV Nord-West Rostock II
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+END:VCALENDAR

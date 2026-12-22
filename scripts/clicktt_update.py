@@ -4,7 +4,7 @@ Spielberichte unter clicktt/reports/<meeting>.json ab. Offene Berichte (noch ohn
 Artikel auf der Website) landen in clicktt/pending.json. Die vollständigen Tabellen stehen in
 clicktt/tables.json; daraus und aus den Spielberichten baut build_stats.py clicktt/stats.js."""
 import json, re, html, os, sys, time, urllib.request, urllib.parse, datetime
-import build_stats
+import build_stats, build_calendar
 
 BASE = "https://ttvmv.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; GSC09-Website-Bot; +https://www.gsc09tischtennis.de)"}
@@ -61,6 +61,16 @@ def full_table(s):
         elif len(c) >= 3 and "zurückgezogen" in " ".join(c):
             out.append({"rank": None, "name": c[2], "withdrawn": True})
     return out
+
+def add_form(rows_full, meetings):
+    """Letzte fünf Ergebnisse jeder Mannschaft der Staffel (S/U/N, neuestes zuletzt)."""
+    form = {}
+    for m in sorted((m for m in meetings if m["date"] and m["score"]), key=lambda m: (m["date"], m["time"])):
+        h, a = map(int, m["score"].split(":"))
+        form.setdefault(m["home"], []).append("S" if h > a else "N" if h < a else "U")
+        form.setdefault(m["away"], []).append("S" if a > h else "N" if a < h else "U")
+    for r in rows_full:
+        if not r.get("withdrawn"): r["form"] = "".join(form.get(r["name"], [])[-5:])
 
 def parse_meetings(s):
     out, last_date, last_day = [], None, None
@@ -126,6 +136,7 @@ def main():
         table = parse_table(tbl)
         rows_full = full_table(tbl)
         if rows_full:
+            add_form(rows_full, parse_meetings(mts))
             for t in g["teams"]: tables[t["id"]] = {"own": team_names[t["id"]], "rows": rows_full}
         for t in g["teams"]:
             row = table.get(team_names[t["id"]])
@@ -179,6 +190,7 @@ def main():
         data["updatedAt"] = today
         data["fetchedAt"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
         open("data.js", "w", encoding="utf-8").write(pre + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + post)
+    build_calendar.main()
     print("\n".join(changed) or "Keine Änderungen.")
     print("Offene Spielberichte ohne Artikel:", pending)
 

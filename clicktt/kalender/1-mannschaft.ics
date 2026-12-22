@@ -1,0 +1,228 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GSC 09 Tischtennis//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GSC 09 Tischtennis · 1. Mannschaft
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a5c7fbd8cb065bf75363@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20260926T100000
+DTEND;TZID=Europe/Berlin:20260926T140000
+SUMMARY:SC Parchim III – Güstrower SC 9:9
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 9:9 (He
+ im:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:1fa0abc997bdde9cc158@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261003T100000
+DTEND;TZID=Europe/Berlin:20261003T140000
+SUMMARY:Güstrower SC – TTC Kröpelin 8:10
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 8:10 (H
+ eim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:e956f01bf61fdccb0618@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261011T100000
+DTEND;TZID=Europe/Berlin:20261011T140000
+SUMMARY:TSV Rostock Süd V – Güstrower SC 9:9
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 9:9 (He
+ im:Gast)\nHeimrecht getauscht/verlegt\, ursprünglicher Termin: Sa. 10.1
+ 0.2026 10:00\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:e88444043d8703982f51@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261017T100000
+DTEND;TZID=Europe/Berlin:20261017T140000
+SUMMARY:SV Hafen Rostock – Güstrower SC 10:2
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 10:2 (H
+ eim:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:f1c39aacb27765c9c099@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261031T100000
+DTEND;TZID=Europe/Berlin:20261031T140000
+SUMMARY:Güstrower SC – SV Nord-West Rostock 8:10
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 8:10 (H
+ eim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:5dbf713490161d0dfc22@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261107T100000
+DTEND;TZID=Europe/Berlin:20261107T140000
+SUMMARY:Güstrower SC – FSV Rühn 10:3
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 10:3 (H
+ eim:Gast)\nHeimrecht getauscht\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:cacd4e18caa8a27809d7@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261114T100000
+DTEND;TZID=Europe/Berlin:20261114T140000
+SUMMARY:TTC Schwerin – Güstrower SC 2:10
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 2:10 (H
+ eim:Gast)\nHeimrecht getauscht\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:e209f42c37a78084740a@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261129T100000
+DTEND;TZID=Europe/Berlin:20261129T140000
+SUMMARY:Post SV Wismar II – Güstrower SC 9:9
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 9:9 (He
+ im:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:1635bb7dcb972d52a1c4@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261205T100000
+DTEND;TZID=Europe/Berlin:20261205T140000
+SUMMARY:Güstrower SC – SV Hafen Rostock II 8:10
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 8:10 (H
+ eim:Gast)\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:ba10f390aa04456cef2d@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T100000
+DTEND;TZID=Europe/Berlin:20261213T140000
+SUMMARY:SV Nord-West Rostock II – Güstrower SC 9:9
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nErgebnis 9:9 (He
+ im:Gast)\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:edd7b1aec8ea99b84198@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270123T100000
+DTEND;TZID=Europe/Berlin:20270123T140000
+SUMMARY:Güstrower SC – SC Parchim III
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:48dd4ea82e1a1e397693@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270207T100000
+DTEND;TZID=Europe/Berlin:20270207T140000
+SUMMARY:TTC Kröpelin – Güstrower SC
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:158e22504c039828c7ea@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270221T100000
+DTEND;TZID=Europe/Berlin:20270221T140000
+SUMMARY:Güstrower SC – TSV Rostock Süd V
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nHeimrecht getaus
+ cht\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:14e1074a0d5c85a7f305@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270227T100000
+DTEND;TZID=Europe/Berlin:20270227T140000
+SUMMARY:Güstrower SC – SV Hafen Rostock
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:4e068f744ec9529d9413@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270306T100000
+DTEND;TZID=Europe/Berlin:20270306T140000
+SUMMARY:SV Nord-West Rostock – Güstrower SC
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:f437de32ca74dd719357@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270313T100000
+DTEND;TZID=Europe/Berlin:20270313T140000
+SUMMARY:FSV Rühn – Güstrower SC
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nHeimrecht getaus
+ cht\nhttps://www.gsc09tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:19018f8ca432b9f42c52@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270320T100000
+DTEND;TZID=Europe/Berlin:20270320T140000
+SUMMARY:Güstrower SC – TTC Schwerin
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nHeimrecht getaus
+ cht\nhttps://www.gsc09tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:503b8870100207096c02@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270410T100000
+DTEND;TZID=Europe/Berlin:20270410T140000
+SUMMARY:Güstrower SC – Post SV Wismar II
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+BEGIN:VEVENT
+UID:2fb8d65da6149bcf7c0b@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270418T100000
+DTEND;TZID=Europe/Berlin:20270418T140000
+SUMMARY:SV Hafen Rostock II – Güstrower SC
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:da9d6ebd5866b3dad78f@gsc09tischtennis.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270424T100000
+DTEND;TZID=Europe/Berlin:20270424T140000
+SUMMARY:Güstrower SC – SV Nord-West Rostock II
+DESCRIPTION:1. Mannschaft · Landesliga Erwachsene West\nhttps://www.gsc0
+ 9tischtennis.de/
+LOCATION:Schule am Inselsee\, Werner-Seelenbinder-Straße 1\, 18273 Güst
+ row
+END:VEVENT
+END:VCALENDAR
