@@ -121,6 +121,26 @@ dialog .cal-links a{text-decoration:none;justify-content:center;text-align:cente
 .share-side .button{width:100%;justify-content:center;margin-top:18px}
 @media(max-width:600px){.share-grid{grid-template-columns:1fr}.share-preview{max-height:52vh}}
 
+/* Mini-Spiel */
+.game-strip{background:var(--yellow);overflow:hidden}
+.game-strip .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:32px;align-items:center;padding-block:34px}
+.game-strip h2{font-size:clamp(28px,3vw,40px)}
+.game-strip p{margin:8px 0 0;font-size:15px}
+.game-ball{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 20%,#f7f7ef 55%,#d9d6bd);animation:juggle .62s cubic-bezier(.2,.6,.4,1) infinite alternate}
+@keyframes juggle{from{transform:translateY(16px)}to{transform:translateY(-20px)}}
+.game h2{margin-bottom:16px}
+.game-stage{position:relative;margin:0 auto;width:min(100%,calc((100dvh - 210px)*.769));touch-action:none;user-select:none;-webkit-user-select:none}
+.game-stage canvas{display:block;width:100%;height:auto;background:var(--forest)}
+.game-over{position:absolute;inset:auto 0 0;padding:26px 24px;background:var(--cream);text-align:center;border:3px solid var(--forest)}
+.game-over[hidden]{display:none}
+dialog .game-text{font-size:15px;color:var(--ink);margin:0 0 16px}
+.game-text b{display:block;font-family:var(--display);font-weight:400;font-size:32px;line-height:1.3}
+.game-trial{display:block;margin-top:16px;font-size:13px}
+.game-trial[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.game-ball{animation:none}}
+@media(max-width:600px){.game-strip .wrap{grid-template-columns:auto 1fr;gap:20px}.game-strip .button{grid-column:1/-1;justify-content:center}}
+@media(max-height:500px){.game h2{position:absolute;font-size:22px}.game-stage{width:max(230px,calc((100dvh - 110px)*.769))}.game-over{padding:14px 12px}dialog .game-text{font-size:13px;margin-bottom:10px}.game-text b{font-size:24px}.game-trial{margin-top:10px}}
+
 /* Fenster */
 dialog .dialog-tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:0 0 20px;overflow-x:auto}
 .dialog-tabs button{border:0;border-bottom:3px solid transparent;background:none;color:var(--muted);font-size:14px;font-weight:700;padding:9px 11px;white-space:nowrap}
