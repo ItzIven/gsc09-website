@@ -27,7 +27,7 @@ dialog .balls i.w{background:var(--forest);border-color:var(--forest)}
 .form-lead__team{font-size:14px;margin:4px 0 20px}
 .form-lead .balls i{width:20px;height:20px}
 .form-lead .balls i.w{background:var(--forest);border-color:var(--forest)}
-.form-lead:enabled:hover .form-lead__name{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.form-lead:hover .form-lead__name{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 .form-list{list-style:none;margin:0;padding:14px 36px;display:flex;flex-direction:column}
 .form-list li{flex:1;display:flex;border-bottom:1px solid #ffffff1f}
 .form-list li:last-child{border:0}
@@ -36,8 +36,7 @@ dialog .balls i.w{background:var(--forest);border-color:var(--forest)}
 .pos{font-family:var(--display);font-size:20px;color:#a4b69e}
 .val{font-family:var(--display);font-size:27px;text-align:right;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
 .val small{font-size:16px;color:#c2d3c2}
-.stats-section button:disabled{cursor:default}
-.stats-section li button:enabled:hover strong{color:var(--yellow)}
+.stats-section li button:hover strong{color:var(--yellow)}
 
 .stat-cols{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:64px;align-items:start}
 .stat-head{min-height:84px;margin-bottom:8px}

@@ -27,15 +27,16 @@
 
   /* ---------- Bereich #statistik ---------- */
   function formBoard(root) {
-    var hot = S.form;
-    var link = function (p) { return p.profile ? ' data-player="' + esc(p.name) + '"' : ' disabled'; }; // Profil nur bei nicht negativer Bilanz
+    var hot = S.players.filter(function (p) { return p.hot; }).sort(function (a, b) {
+      return wins(b.form) / b.form.length - wins(a.form) / a.form.length || b.formSets - a.formSets;
+    }).slice(0, 5);
     if (!hot.length) { root.hidden = true; return; }
     var top = hot[0];
     root.innerHTML =
-      '<button class="form-lead"' + link(top) + '><span class="form-lead__score"><b data-count="' + wins(top.form) + '">' + wins(top.form) + '</b><span>von ' + top.form.length + '<br>Einzeln gewonnen</span></span>' +
+      '<button class="form-lead" data-player="' + esc(top.name) + '"><span class="form-lead__score"><b data-count="' + wins(top.form) + '">' + wins(top.form) + '</b><span>von ' + top.form.length + '<br>Einzeln gewonnen</span></span>' +
       '<span class="form-lead__name">' + esc(top.name) + '</span><span class="form-lead__team">' + TEAM[top.teams[0]] + '</span>' + balls(top.form) + '</button>' +
       '<ol class="form-list" start="2">' + hot.slice(1).map(function (p, i) {
-        return '<li><button' + link(p) + '><span class="pos">' + (i + 2) + '</span><span class="who"><strong>' + esc(p.name) + '</strong><small>' + TEAM[p.teams[0]] + '</small></span>' + balls(p.form) + '<span class="val">' + wins(p.form) + '<small>/' + p.form.length + '</small></span></button></li>';
+        return '<li><button data-player="' + esc(p.name) + '"><span class="pos">' + (i + 2) + '</span><span class="who"><strong>' + esc(p.name) + '</strong><small>' + TEAM[p.teams[0]] + '</small></span>' + balls(p.form) + '<span class="val">' + wins(p.form) + '<small>/' + p.form.length + '</small></span></button></li>';
       }).join('') + '</ol>';
   }
   function bar(w, l, max) {
@@ -111,7 +112,7 @@
       '<div class="profile-top"><b>' + p.w + ':' + p.l + '</b><span>Einzel in der Saison ' + esc(D.season) + '<br>' + Math.round(p.w / n * 100) + ' % gewonnen</span></div>' +
       '<h3 class="roster-heading">Form · letzte ' + p.form.length + ' Einzel</h3>' + balls(p.form) +
       (n > 3 ? '<h3 class="roster-heading">Saisonverlauf · Siege minus Niederlagen</h3>' + curve(p.games) : '') +
-      '<dl class="profile-stats">' + stat(p.sw + ':' + p.sl, 'Sätze') + (p.fw >= p.fl ? stat(p.fw + ':' + p.fl, 'Fünfsatzspiele') : '') + stat(p.best, 'Beste Siegesserie') + stat(p.back, '0:2 gedreht') + '</dl>' +
+      '<dl class="profile-stats">' + stat(p.sw + ':' + p.sl, 'Sätze') + stat(p.fw + ':' + p.fl, 'Fünfsatzspiele') + stat(p.best, 'Beste Siegesserie') + stat(p.back, '0:2 gedreht') + '</dl>' +
       (p.partners.length ? '<h3 class="roster-heading">Im Doppel</h3><ul class="plain-list">' + p.partners.map(function (x) { return '<li><span>mit ' + esc(x.with) + '</span><b>' + x.w + ':' + x.l + '</b></li>'; }).join('') + '</ul>' : '') +
       '<h3 class="roster-heading">Letzte Einzel</h3><ul class="plain-list">' + p.games.slice(-8).reverse().map(function (g) {
         return '<li><span><time datetime="' + g.d + '">' + day(g.d) + '</time> ' + esc(g.opp) + '</span><b class="' + (g.w ? 'is-w' : 'is-l') + '">' + g.s + '</b></li>';
@@ -136,7 +137,7 @@
     if (S.teams[id] && stats) stats.insertAdjacentHTML('beforeend', teamForm(id));
     var ps = S.players.filter(function (p) { return p.byTeam[id]; }).sort(function (a, b) { return b.byTeam[id][0] - a.byTeam[id][0] || a.byTeam[id][1] - b.byTeam[id][1]; });
     var tabs = [['Tabelle', table(id)],
-      ['Spieler', ps.length ? '<ul class="plain-list">' + ps.map(function (p) { return '<li><button data-player="' + esc(p.name) + '">' + esc(p.name) + '</button><b>' + p.byTeam[id].join(':') + '</b></li>'; }).join('') + '</ul><p class="source-note">Einzelbilanz in dieser Mannschaft, nur ausgeglichene und positive Bilanzen. Name antippen für das Profil.</p>' : ''],
+      ['Spieler', ps.length ? '<ul class="plain-list">' + ps.map(function (p) { return '<li><button data-player="' + esc(p.name) + '">' + esc(p.name) + '</button><b>' + p.byTeam[id].join(':') + '</b></li>'; }).join('') + '</ul><p class="source-note">Einzelbilanz in dieser Mannschaft. Name antippen für das Profil.</p>' : ''],
       ['Ergebnisse', (S.teams[id] || []).length ? '<ul class="plain-list">' + S.teams[id].slice().reverse().map(function (g) { return '<li><span><time datetime="' + g.d + '">' + day(g.d) + '</time> ' + (g.home ? 'gegen ' : 'bei ') + esc(g.opp) + '</span><span class="wdl"><b>' + esc(g.score) + '</b><i class="' + g.r + '"><span class="sr-only">' + RES[g.r] + '</span><span aria-hidden="true">' + g.r + '</span></i></span></li>'; }).join('') + '</ul><p class="source-note">Ergebnisse in der Form Heim:Gast.</p>' : ''],
       ['Aufstellung', null]].filter(function (t) { return t[1] !== ''; });
     var bar = document.createElement('div'); bar.className = 'dialog-tabs'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Ansicht');

@@ -42,8 +42,8 @@ V `5. MANNSCHAFT · 3. KREISKLASSE` · U19 `NACHWUCHS · LANDESLIGA JUNGEN 19 WE
 - `scripts/build_stats.py` berechnet aus `clicktt/reports/*.json` und `clicktt/tables.json` die Datei `clicktt/stats.js`.
   Läuft automatisch beim täglichen Abgleich, nichts von Hand ändern.
 - Regeln: Einzelstatistiken nur aus dem Erwachsenen-Spielbetrieb (U19 nur als Mannschaft), kampflose Spiele zählen nicht,
-  Gegner nur mit Verein, keine Q-TTR-Werte,
-  negative Bilanzen (Spieler, Doppel) werden nicht gezeigt. Form = letzte 10 Einzel (mind. 8 gespielt, letzter Einsatz max. 45 Tage her).
+  Gegner nur mit Verein, keine Q-TTR-Werte.
+  Alle Bilanzen werden gezeigt, auch negative – aber keine Negativrekorde oder Schlusslicht-Listen. Form = letzte 10 Einzel (mind. 8 gespielt, letzter Einsatz max. 45 Tage her).
 - Mannschaftsfenster (Tabelle, Spieler, Ergebnisse, Aufstellung), Spielerprofile, Spielverlaufs-Grafik in jedem Bericht und die
   Farben der Ergebniskarten (Sieg/Remis/Niederlage) entstehen automatisch über die Meeting-ID in `data-source-url`.
 - `motion.js`: Ball im Kopfbereich und Einblendungen, bei „Bewegung reduzieren“ abgeschaltet.
