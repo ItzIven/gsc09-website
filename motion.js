@@ -54,7 +54,7 @@
         io.unobserve(e.target); e.target.classList.add('is-in');
         [].forEach.call(e.target.querySelectorAll('[data-count]'), count);
       });
-    }, { threshold: .15 });
+    }, { rootMargin: '0px 0px -60px' });
     // Nur was noch unterhalb des Bildschirms liegt, wird vorbereitet – sichtbare Inhalte flackern nie.
     [].forEach.call(document.querySelectorAll('.current-news, #form-board, .stat-cols, .record-block, .team-list'), function (el) {
       if (el.getBoundingClientRect().top > innerHeight) { el.classList.add('anim'); io.observe(el); }
