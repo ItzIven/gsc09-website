@@ -12,7 +12,8 @@
     "games": "100:13",
     "diff": "+87",
     "points": "20:0",
-    "mark": "Aufsteiger"
+    "mark": "Aufsteiger",
+    "form": "SSSSS"
    },
    {
     "rank": 2,
@@ -24,7 +25,8 @@
     "games": "89:58",
     "diff": "+31",
     "points": "16:4",
-    "mark": "Relegation"
+    "mark": "Relegation",
+    "form": "SNSSU"
    },
    {
     "rank": 3,
@@ -36,7 +38,8 @@
     "games": "80:75",
     "diff": "+5",
     "points": "12:8",
-    "mark": null
+    "mark": null,
+    "form": "NSSSN"
    },
    {
     "rank": 4,
@@ -48,7 +51,8 @@
     "games": "68:72",
     "diff": "-4",
     "points": "11:9",
-    "mark": null
+    "mark": null,
+    "form": "NSNNS"
    },
    {
     "rank": 5,
@@ -60,7 +64,8 @@
     "games": "73:67",
     "diff": "+6",
     "points": "10:10",
-    "mark": null
+    "mark": null,
+    "form": "NSNUU"
    },
    {
     "rank": 6,
@@ -72,7 +77,8 @@
     "games": "73:85",
     "diff": "-12",
     "points": "9:11",
-    "mark": null
+    "mark": null,
+    "form": "NNSNU"
    },
    {
     "rank": 7,
@@ -84,7 +90,8 @@
     "games": "82:81",
     "diff": "+1",
     "points": "8:12",
-    "mark": null
+    "mark": null,
+    "form": "SSUNU"
    },
    {
     "rank": 8,
@@ -96,7 +103,8 @@
     "games": "65:74",
     "diff": "-9",
     "points": "8:12",
-    "mark": "Relegation"
+    "mark": "Relegation",
+    "form": "SNNNN"
    },
    {
     "rank": 9,
@@ -108,7 +116,8 @@
     "games": "75:91",
     "diff": "-16",
     "points": "8:12",
-    "mark": "Absteiger"
+    "mark": "Absteiger",
+    "form": "SNUUU"
    },
    {
     "rank": 10,
@@ -120,7 +129,8 @@
     "games": "53:95",
     "diff": "-42",
     "points": "4:16",
-    "mark": "Absteiger"
+    "mark": "Absteiger",
+    "form": "NNNUS"
    },
    {
     "rank": 11,
@@ -132,7 +142,8 @@
     "games": "48:95",
     "diff": "-47",
     "points": "4:16",
-    "mark": "Absteiger"
+    "mark": "Absteiger",
+    "form": "NSUUN"
    }
   ]
  },
@@ -149,7 +160,8 @@
     "games": "80:40",
     "diff": "+40",
     "points": "16:0",
-    "mark": null
+    "mark": null,
+    "form": "SSSSS"
    },
    {
     "rank": 2,
@@ -161,7 +173,8 @@
     "games": "74:54",
     "diff": "+20",
     "points": "13:3",
-    "mark": null
+    "mark": null,
+    "form": "SNUSS"
    },
    {
     "rank": 3,
@@ -173,7 +186,8 @@
     "games": "73:50",
     "diff": "+23",
     "points": "12:4",
-    "mark": null
+    "mark": null,
+    "form": "NSUSS"
    },
    {
     "rank": 4,
@@ -185,7 +199,8 @@
     "games": "64:62",
     "diff": "+2",
     "points": "10:6",
-    "mark": null
+    "mark": null,
+    "form": "NNSSS"
    },
    {
     "rank": 5,
@@ -197,7 +212,8 @@
     "games": "64:58",
     "diff": "+6",
     "points": "8:8",
-    "mark": null
+    "mark": null,
+    "form": "SNNNN"
    },
    {
     "rank": 6,
@@ -209,7 +225,8 @@
     "games": "57:63",
     "diff": "-6",
     "points": "5:11",
-    "mark": null
+    "mark": null,
+    "form": "NNSNS"
    },
    {
     "rank": 7,
@@ -221,7 +238,8 @@
     "games": "57:69",
     "diff": "-12",
     "points": "5:11",
-    "mark": null
+    "mark": null,
+    "form": "SUSNN"
    },
    {
     "rank": 8,
@@ -233,7 +251,8 @@
     "games": "47:78",
     "diff": "-31",
     "points": "2:14",
-    "mark": null
+    "mark": null,
+    "form": "NUNNN"
    },
    {
     "rank": 9,
@@ -245,7 +264,8 @@
     "games": "37:79",
     "diff": "-42",
     "points": "1:15",
-    "mark": null
+    "mark": null,
+    "form": "NNNNN"
    },
    {
     "rank": null,
@@ -267,7 +287,8 @@
     "games": "80:40",
     "diff": "+40",
     "points": "16:0",
-    "mark": null
+    "mark": null,
+    "form": "SSSSS"
    },
    {
     "rank": 2,
@@ -279,7 +300,8 @@
     "games": "74:54",
     "diff": "+20",
     "points": "13:3",
-    "mark": null
+    "mark": null,
+    "form": "SNUSS"
    },
    {
     "rank": 3,
@@ -291,7 +313,8 @@
     "games": "73:50",
     "diff": "+23",
     "points": "12:4",
-    "mark": null
+    "mark": null,
+    "form": "NSUSS"
    },
    {
     "rank": 4,
@@ -303,7 +326,8 @@
     "games": "64:62",
     "diff": "+2",
     "points": "10:6",
-    "mark": null
+    "mark": null,
+    "form": "NNSSS"
    },
    {
     "rank": 5,
@@ -315,7 +339,8 @@
     "games": "64:58",
     "diff": "+6",
     "points": "8:8",
-    "mark": null
+    "mark": null,
+    "form": "SNNNN"
    },
    {
     "rank": 6,
@@ -327,7 +352,8 @@
     "games": "57:63",
     "diff": "-6",
     "points": "5:11",
-    "mark": null
+    "mark": null,
+    "form": "NNSNS"
    },
    {
     "rank": 7,
@@ -339,7 +365,8 @@
     "games": "57:69",
     "diff": "-12",
     "points": "5:11",
-    "mark": null
+    "mark": null,
+    "form": "SUSNN"
    },
    {
     "rank": 8,
@@ -351,7 +378,8 @@
     "games": "47:78",
     "diff": "-31",
     "points": "2:14",
-    "mark": null
+    "mark": null,
+    "form": "NUNNN"
    },
    {
     "rank": 9,
@@ -363,7 +391,8 @@
     "games": "37:79",
     "diff": "-42",
     "points": "1:15",
-    "mark": null
+    "mark": null,
+    "form": "NNNNN"
    },
    {
     "rank": null,
@@ -385,7 +414,8 @@
     "games": "77:44",
     "diff": "+33",
     "points": "14:2",
-    "mark": "Aufsteiger"
+    "mark": "Aufsteiger",
+    "form": "SSSSS"
    },
    {
     "rank": 2,
@@ -397,7 +427,8 @@
     "games": "76:44",
     "diff": "+32",
     "points": "13:3",
-    "mark": null
+    "mark": null,
+    "form": "UNSSS"
    },
    {
     "rank": 3,
@@ -409,7 +440,8 @@
     "games": "73:52",
     "diff": "+21",
     "points": "11:5",
-    "mark": null
+    "mark": null,
+    "form": "NSSUS"
    },
    {
     "rank": 4,
@@ -421,7 +453,8 @@
     "games": "69:50",
     "diff": "+19",
     "points": "10:6",
-    "mark": null
+    "mark": null,
+    "form": "SSSUN"
    },
    {
     "rank": 5,
@@ -433,7 +466,8 @@
     "games": "65:65",
     "diff": "0",
     "points": "9:7",
-    "mark": null
+    "mark": null,
+    "form": "SSNNN"
    },
    {
     "rank": 6,
@@ -445,7 +479,8 @@
     "games": "53:57",
     "diff": "-4",
     "points": "7:9",
-    "mark": null
+    "mark": null,
+    "form": "SUNNN"
    },
    {
     "rank": 7,
@@ -457,7 +492,8 @@
     "games": "44:68",
     "diff": "-24",
     "points": "5:11",
-    "mark": null
+    "mark": null,
+    "form": "NNNSS"
    },
    {
     "rank": 8,
@@ -469,7 +505,8 @@
     "games": "37:73",
     "diff": "-36",
     "points": "2:14",
-    "mark": null
+    "mark": null,
+    "form": "NNSNN"
    },
    {
     "rank": 9,
@@ -481,7 +518,8 @@
     "games": "38:79",
     "diff": "-41",
     "points": "1:15",
-    "mark": "Absteiger"
+    "mark": "Absteiger",
+    "form": "NUNNN"
    }
   ]
  },
@@ -498,7 +536,8 @@
     "games": "70:16",
     "diff": "+54",
     "points": "14:0",
-    "mark": "Aufsteiger"
+    "mark": "Aufsteiger",
+    "form": "SSSSS"
    },
    {
     "rank": 2,
@@ -510,7 +549,8 @@
     "games": "62:15",
     "diff": "+47",
     "points": "12:2",
-    "mark": null
+    "mark": null,
+    "form": "SSSSS"
    },
    {
     "rank": 3,
@@ -522,7 +562,8 @@
     "games": "55:49",
     "diff": "+6",
     "points": "10:4",
-    "mark": null
+    "mark": null,
+    "form": "NSSSS"
    },
    {
     "rank": 4,
@@ -534,7 +575,8 @@
     "games": "45:46",
     "diff": "-1",
     "points": "8:6",
-    "mark": null
+    "mark": null,
+    "form": "SNNSN"
    },
    {
     "rank": 5,
@@ -546,7 +588,8 @@
     "games": "36:59",
     "diff": "-23",
     "points": "4:10",
-    "mark": null
+    "mark": null,
+    "form": "SNNNN"
    },
    {
     "rank": 6,
@@ -558,7 +601,8 @@
     "games": "33:64",
     "diff": "-31",
     "points": "4:10",
-    "mark": null
+    "mark": null,
+    "form": "NSSNN"
    },
    {
     "rank": 7,
@@ -570,7 +614,8 @@
     "games": "38:62",
     "diff": "-24",
     "points": "2:12",
-    "mark": null
+    "mark": null,
+    "form": "NNNNN"
    },
    {
     "rank": 8,
@@ -582,7 +627,8 @@
     "games": "40:68",
     "diff": "-28",
     "points": "2:12",
-    "mark": null
+    "mark": null,
+    "form": "NNNNS"
    }
   ]
  },
@@ -599,7 +645,8 @@
     "games": "25:15",
     "diff": "+10",
     "points": "6:2",
-    "mark": null
+    "mark": null,
+    "form": "SSUSU"
    },
    {
     "rank": 2,
@@ -611,7 +658,8 @@
     "games": "23:17",
     "diff": "+6",
     "points": "5:3",
-    "mark": null
+    "mark": null,
+    "form": "SUUU"
    },
    {
     "rank": 3,
@@ -623,7 +671,8 @@
     "games": "21:19",
     "diff": "+2",
     "points": "4:4",
-    "mark": null
+    "mark": null,
+    "form": "SNSN"
    },
    {
     "rank": 4,
@@ -635,7 +684,8 @@
     "games": "15:25",
     "diff": "-10",
     "points": "3:5",
-    "mark": null
+    "mark": null,
+    "form": "NNUS"
    },
    {
     "rank": 5,
@@ -647,7 +697,8 @@
     "games": "16:24",
     "diff": "-8",
     "points": "2:6",
-    "mark": null
+    "mark": null,
+    "form": "SNUUN"
    },
    {
     "rank": null,
