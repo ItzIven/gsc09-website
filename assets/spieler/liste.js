@@ -1,8 +1,10 @@
 window.GSC_PORTRAITS = {
  "Christian Peters": "christian-peters",
+ "Enya Raetsch": "enya-raetsch",
  "Erik Kneifel": "erik-kneifel",
  "Hans-Jürgen Drögmöller": "hans-juergen-droegmoeller",
  "Hermann Meyer": "hermann-meyer",
+ "Isabell Mokosch": "isabell-mokosch",
  "Iven Kammin": "iven-kammin",
  "Johannes Wilkenloh": "johannes-wilkenloh",
  "Klaus-Peter Lau": "klaus-peter-lau",
@@ -15,6 +17,7 @@ window.GSC_PORTRAITS = {
  "Olaf Zimmermann": "olaf-zimmermann",
  "Stefan Kammin": "stefan-kammin",
  "Stefan Ruß": "stefan-russ",
+ "Til Burmeister": "til-burmeister",
  "Tim Blaffert": "tim-blaffert",
  "Torsten Batarow": "torsten-batarow",
  "Torsten Lau": "torsten-lau",
