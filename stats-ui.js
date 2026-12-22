@@ -39,7 +39,7 @@
     var rows = names.map(function (n) { return t.rows.filter(function (r) { return r.name === n; })[0]; });
     if (!rows[0] || !rows[1] || !rows[0].rank || !rows[1].rank) return '';
     var side = function (r, i) {
-      return '<div><strong>' + esc(names[i]) + '</strong><b>Platz ' + r.rank + '</b><span>' + esc(r.points) + ' Punkte</span>' + (r.form ? '<span class="wdl" role="img" aria-label="Letzte Spiele: ' + r.form.split('').map(function (c) { return RES[c]; }).join(', ') + '">' +
+      return '<div><strong>' + esc(names[i]).replace(/\//g, '/<wbr>').replace(/ (?=[IV]+$)/, '&nbsp;') + '</strong><b>Platz ' + r.rank + '</b><span>' + esc(r.points) + ' Punkte</span>' + (r.form ? '<span class="wdl" role="img" aria-label="Letzte Spiele: ' + r.form.split('').map(function (c) { return RES[c]; }).join(', ') + '">' +
         r.form.split('').map(function (c) { return '<i class="' + c + '">' + c + '</i>'; }).join('') + '</span>' : '') + '</div>';
     };
     var first = D.fixtures.filter(function (g) { return g.score && g.leagueCode === f.leagueCode && tidy(g.homeName) === names[1] && tidy(g.awayName) === names[0]; })[0];
@@ -49,6 +49,7 @@
     var card = $('#heimspiel .next-match__card'), f = upcoming()[0];
     // Nur ergänzen, wenn oben wirklich dieses Spiel angekündigt ist
     if (!card || !f || tidy($('[data-nm="teams"]', card).textContent) !== tidy(f.homeName) + ' vs. ' + tidy(f.awayName)) return;
+    $('[data-nm="teams"]', card).childNodes.forEach(function (n) { if (n.nodeType === 3) n.nodeValue = n.nodeValue.replace(/ (?=[IV]+$)/, '\u00a0'); }); // "SC II" nicht trennen
     card.insertAdjacentHTML('beforeend', duel(f));
   }
 

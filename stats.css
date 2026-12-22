@@ -77,7 +77,8 @@ dialog .balls i.w{background:var(--forest);border-color:var(--forest)}
 
 /* Vorschau aufs nächste Spiel */
 .duel{display:grid;grid-template-columns:1fr 1fr;grid-column:1/-1;border-top:1px solid #ffffff26}
-.duel>div{padding:24px 44px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:baseline;min-width:0}
+.duel>div{padding:24px 44px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:baseline;align-content:start;min-width:0}
+.next-match__teams{text-wrap:balance}
 .duel>div+div{border-left:1px solid #ffffff26}
 .duel strong{grid-column:1/-1;font-size:15px;overflow-wrap:anywhere}
 .duel b{font-family:var(--display);font-weight:400;font-size:30px;line-height:1.2;white-space:nowrap}
