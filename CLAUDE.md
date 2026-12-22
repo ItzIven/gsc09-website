@@ -38,6 +38,15 @@ V `5. MANNSCHAFT · 3. KREISKLASSE` · U19 `NACHWUCHS · LANDESLIGA JUNGEN 19 WE
 - `node --check data.js`, HTML-Struktur intakt (öffnende/schließende Tags), jede Zahl im Text gegen das JSON.
 - Commit-Nachricht auf Deutsch. Danach `clicktt/pending.json` ist beim nächsten Abgleich automatisch leer.
 
+## Statistik (stats-ui.js / stats.css / motion.js)
+- `scripts/build_stats.py` berechnet aus `clicktt/reports/*.json` und `clicktt/tables.json` die Datei `clicktt/stats.js`.
+  Läuft automatisch beim täglichen Abgleich, nichts von Hand ändern.
+- Regeln: Einzelstatistiken nur aus dem Erwachsenen-Spielbetrieb (U19 nur als Mannschaft), kampflose Spiele zählen nicht,
+  Gegner nur mit Verein, keine Q-TTR-Werte. Form = letzte 10 Einzel (mind. 8 gespielt, letzter Einsatz max. 45 Tage her).
+- Mannschaftsfenster (Tabelle, Spieler, Ergebnisse, Aufstellung), Spielerprofile, Spielverlaufs-Grafik in jedem Bericht und die
+  Farben der Ergebniskarten (Sieg/Remis/Niederlage) entstehen automatisch über die Meeting-ID in `data-source-url`.
+- `motion.js`: Ball im Kopfbereich und Einblendungen, bei „Bewegung reduzieren“ abgeschaltet.
+
 ## Weitere Bausteine (extras.js / extras.css)
 - **Nächstes Heimspiel** (`#heimspiel`): automatisch aus `data.js` (nächstes Heimspiel ohne Ergebnis, Countdown,
   am Spieltag der 1. Mannschaft Livestream-Link zu YouTube – gestreamt wird nur bei der Ersten). Nichts zu pflegen.

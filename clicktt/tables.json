@@ -1,0 +1,659 @@
+{
+ "I": {
+  "own": "Güstrower SC",
+  "rows": [
+   {
+    "rank": 1,
+    "name": "SV Hafen Rostock",
+    "played": 10,
+    "s": 10,
+    "u": 0,
+    "n": 0,
+    "games": "100:13",
+    "diff": "+87",
+    "points": "20:0",
+    "mark": "Aufsteiger"
+   },
+   {
+    "rank": 2,
+    "name": "SV Nord-West Rostock",
+    "played": 10,
+    "s": 7,
+    "u": 2,
+    "n": 1,
+    "games": "89:58",
+    "diff": "+31",
+    "points": "16:4",
+    "mark": "Relegation"
+   },
+   {
+    "rank": 3,
+    "name": "SV Hafen Rostock II",
+    "played": 10,
+    "s": 6,
+    "u": 0,
+    "n": 4,
+    "games": "80:75",
+    "diff": "+5",
+    "points": "12:8",
+    "mark": null
+   },
+   {
+    "rank": 4,
+    "name": "FSV Rühn",
+    "played": 10,
+    "s": 5,
+    "u": 1,
+    "n": 4,
+    "games": "68:72",
+    "diff": "-4",
+    "points": "11:9",
+    "mark": null
+   },
+   {
+    "rank": 5,
+    "name": "TTC Schwerin",
+    "played": 10,
+    "s": 4,
+    "u": 2,
+    "n": 4,
+    "games": "73:67",
+    "diff": "+6",
+    "points": "10:10",
+    "mark": null
+   },
+   {
+    "rank": 6,
+    "name": "SC Parchim III",
+    "played": 10,
+    "s": 3,
+    "u": 3,
+    "n": 4,
+    "games": "73:85",
+    "diff": "-12",
+    "points": "9:11",
+    "mark": null
+   },
+   {
+    "rank": 7,
+    "name": "Güstrower SC",
+    "played": 10,
+    "s": 2,
+    "u": 4,
+    "n": 4,
+    "games": "82:81",
+    "diff": "+1",
+    "points": "8:12",
+    "mark": null
+   },
+   {
+    "rank": 8,
+    "name": "TTC Kröpelin",
+    "played": 10,
+    "s": 4,
+    "u": 0,
+    "n": 6,
+    "games": "65:74",
+    "diff": "-9",
+    "points": "8:12",
+    "mark": "Relegation"
+   },
+   {
+    "rank": 9,
+    "name": "SV Nord-West Rostock II",
+    "played": 10,
+    "s": 2,
+    "u": 4,
+    "n": 4,
+    "games": "75:91",
+    "diff": "-16",
+    "points": "8:12",
+    "mark": "Absteiger"
+   },
+   {
+    "rank": 10,
+    "name": "TSV Rostock Süd V",
+    "played": 10,
+    "s": 1,
+    "u": 2,
+    "n": 7,
+    "games": "53:95",
+    "diff": "-42",
+    "points": "4:16",
+    "mark": "Absteiger"
+   },
+   {
+    "rank": 11,
+    "name": "Post SV Wismar II",
+    "played": 10,
+    "s": 1,
+    "u": 2,
+    "n": 7,
+    "games": "48:95",
+    "diff": "-47",
+    "points": "4:16",
+    "mark": "Absteiger"
+   }
+  ]
+ },
+ "II": {
+  "own": "Güstrower SC II",
+  "rows": [
+   {
+    "rank": 1,
+    "name": "Gülzower SV",
+    "played": 8,
+    "s": 8,
+    "u": 0,
+    "n": 0,
+    "games": "80:40",
+    "diff": "+40",
+    "points": "16:0",
+    "mark": null
+   },
+   {
+    "rank": 2,
+    "name": "KSG Lalendorf/Wattmannshagen",
+    "played": 8,
+    "s": 6,
+    "u": 1,
+    "n": 1,
+    "games": "74:54",
+    "diff": "+20",
+    "points": "13:3",
+    "mark": null
+   },
+   {
+    "rank": 3,
+    "name": "Güstrower SC II",
+    "played": 8,
+    "s": 5,
+    "u": 2,
+    "n": 1,
+    "games": "73:50",
+    "diff": "+23",
+    "points": "12:4",
+    "mark": null
+   },
+   {
+    "rank": 4,
+    "name": "Schwaaner SV",
+    "played": 8,
+    "s": 5,
+    "u": 0,
+    "n": 3,
+    "games": "64:62",
+    "diff": "+2",
+    "points": "10:6",
+    "mark": null
+   },
+   {
+    "rank": 5,
+    "name": "SV Aufbau Liessow/Diekhof",
+    "played": 8,
+    "s": 4,
+    "u": 0,
+    "n": 4,
+    "games": "64:58",
+    "diff": "+6",
+    "points": "8:8",
+    "mark": null
+   },
+   {
+    "rank": 6,
+    "name": "TTC Kröpelin III",
+    "played": 8,
+    "s": 2,
+    "u": 1,
+    "n": 5,
+    "games": "57:63",
+    "diff": "-6",
+    "points": "5:11",
+    "mark": null
+   },
+   {
+    "rank": 7,
+    "name": "Güstrower SC III",
+    "played": 8,
+    "s": 2,
+    "u": 1,
+    "n": 5,
+    "games": "57:69",
+    "diff": "-12",
+    "points": "5:11",
+    "mark": null
+   },
+   {
+    "rank": 8,
+    "name": "TSG Neubukow",
+    "played": 8,
+    "s": 0,
+    "u": 2,
+    "n": 6,
+    "games": "47:78",
+    "diff": "-31",
+    "points": "2:14",
+    "mark": null
+   },
+   {
+    "rank": 9,
+    "name": "KV Lohmen",
+    "played": 8,
+    "s": 0,
+    "u": 1,
+    "n": 7,
+    "games": "37:79",
+    "diff": "-42",
+    "points": "1:15",
+    "mark": null
+   },
+   {
+    "rank": null,
+    "name": "FSV Rühn II",
+    "withdrawn": true
+   }
+  ]
+ },
+ "III": {
+  "own": "Güstrower SC III",
+  "rows": [
+   {
+    "rank": 1,
+    "name": "Gülzower SV",
+    "played": 8,
+    "s": 8,
+    "u": 0,
+    "n": 0,
+    "games": "80:40",
+    "diff": "+40",
+    "points": "16:0",
+    "mark": null
+   },
+   {
+    "rank": 2,
+    "name": "KSG Lalendorf/Wattmannshagen",
+    "played": 8,
+    "s": 6,
+    "u": 1,
+    "n": 1,
+    "games": "74:54",
+    "diff": "+20",
+    "points": "13:3",
+    "mark": null
+   },
+   {
+    "rank": 3,
+    "name": "Güstrower SC II",
+    "played": 8,
+    "s": 5,
+    "u": 2,
+    "n": 1,
+    "games": "73:50",
+    "diff": "+23",
+    "points": "12:4",
+    "mark": null
+   },
+   {
+    "rank": 4,
+    "name": "Schwaaner SV",
+    "played": 8,
+    "s": 5,
+    "u": 0,
+    "n": 3,
+    "games": "64:62",
+    "diff": "+2",
+    "points": "10:6",
+    "mark": null
+   },
+   {
+    "rank": 5,
+    "name": "SV Aufbau Liessow/Diekhof",
+    "played": 8,
+    "s": 4,
+    "u": 0,
+    "n": 4,
+    "games": "64:58",
+    "diff": "+6",
+    "points": "8:8",
+    "mark": null
+   },
+   {
+    "rank": 6,
+    "name": "TTC Kröpelin III",
+    "played": 8,
+    "s": 2,
+    "u": 1,
+    "n": 5,
+    "games": "57:63",
+    "diff": "-6",
+    "points": "5:11",
+    "mark": null
+   },
+   {
+    "rank": 7,
+    "name": "Güstrower SC III",
+    "played": 8,
+    "s": 2,
+    "u": 1,
+    "n": 5,
+    "games": "57:69",
+    "diff": "-12",
+    "points": "5:11",
+    "mark": null
+   },
+   {
+    "rank": 8,
+    "name": "TSG Neubukow",
+    "played": 8,
+    "s": 0,
+    "u": 2,
+    "n": 6,
+    "games": "47:78",
+    "diff": "-31",
+    "points": "2:14",
+    "mark": null
+   },
+   {
+    "rank": 9,
+    "name": "KV Lohmen",
+    "played": 8,
+    "s": 0,
+    "u": 1,
+    "n": 7,
+    "games": "37:79",
+    "diff": "-42",
+    "points": "1:15",
+    "mark": null
+   },
+   {
+    "rank": null,
+    "name": "FSV Rühn II",
+    "withdrawn": true
+   }
+  ]
+ },
+ "IV": {
+  "own": "Güstrower SC IV",
+  "rows": [
+   {
+    "rank": 1,
+    "name": "KSG Lalendorf/Wattmannshagen II",
+    "played": 8,
+    "s": 7,
+    "u": 0,
+    "n": 1,
+    "games": "77:44",
+    "diff": "+33",
+    "points": "14:2",
+    "mark": "Aufsteiger"
+   },
+   {
+    "rank": 2,
+    "name": "TSV Einheit Tessin",
+    "played": 8,
+    "s": 6,
+    "u": 1,
+    "n": 1,
+    "games": "76:44",
+    "diff": "+32",
+    "points": "13:3",
+    "mark": null
+   },
+   {
+    "rank": 3,
+    "name": "SSV Satow",
+    "played": 8,
+    "s": 4,
+    "u": 3,
+    "n": 1,
+    "games": "73:52",
+    "diff": "+21",
+    "points": "11:5",
+    "mark": null
+   },
+   {
+    "rank": 4,
+    "name": "TTV Teterow",
+    "played": 8,
+    "s": 4,
+    "u": 2,
+    "n": 2,
+    "games": "69:50",
+    "diff": "+19",
+    "points": "10:6",
+    "mark": null
+   },
+   {
+    "rank": 5,
+    "name": "SV Aufbau Liessow/Diekhof II",
+    "played": 8,
+    "s": 4,
+    "u": 1,
+    "n": 3,
+    "games": "65:65",
+    "diff": "0",
+    "points": "9:7",
+    "mark": null
+   },
+   {
+    "rank": 6,
+    "name": "Güstrower SC IV",
+    "played": 8,
+    "s": 3,
+    "u": 1,
+    "n": 4,
+    "games": "53:57",
+    "diff": "-4",
+    "points": "7:9",
+    "mark": null
+   },
+   {
+    "rank": 7,
+    "name": "FSV Rühn III",
+    "played": 8,
+    "s": 2,
+    "u": 1,
+    "n": 5,
+    "games": "44:68",
+    "diff": "-24",
+    "points": "5:11",
+    "mark": null
+   },
+   {
+    "rank": 8,
+    "name": "SV Empor Kühlungsborn",
+    "played": 8,
+    "s": 1,
+    "u": 0,
+    "n": 7,
+    "games": "37:73",
+    "diff": "-36",
+    "points": "2:14",
+    "mark": null
+   },
+   {
+    "rank": 9,
+    "name": "TTV Laage",
+    "played": 8,
+    "s": 0,
+    "u": 1,
+    "n": 7,
+    "games": "38:79",
+    "diff": "-41",
+    "points": "1:15",
+    "mark": "Absteiger"
+   }
+  ]
+ },
+ "V": {
+  "own": "Güstrower SC V",
+  "rows": [
+   {
+    "rank": 1,
+    "name": "SSV Satow III",
+    "played": 7,
+    "s": 7,
+    "u": 0,
+    "n": 0,
+    "games": "70:16",
+    "diff": "+54",
+    "points": "14:0",
+    "mark": "Aufsteiger"
+   },
+   {
+    "rank": 2,
+    "name": "TSG Neubukow II",
+    "played": 7,
+    "s": 6,
+    "u": 0,
+    "n": 1,
+    "games": "62:15",
+    "diff": "+47",
+    "points": "12:2",
+    "mark": null
+   },
+   {
+    "rank": 3,
+    "name": "TTV Teterow IV",
+    "played": 7,
+    "s": 5,
+    "u": 0,
+    "n": 2,
+    "games": "55:49",
+    "diff": "+6",
+    "points": "10:4",
+    "mark": null
+   },
+   {
+    "rank": 4,
+    "name": "Güstrower SC V",
+    "played": 7,
+    "s": 4,
+    "u": 0,
+    "n": 3,
+    "games": "45:46",
+    "diff": "-1",
+    "points": "8:6",
+    "mark": null
+   },
+   {
+    "rank": 5,
+    "name": "TTV Laage III",
+    "played": 7,
+    "s": 2,
+    "u": 0,
+    "n": 5,
+    "games": "36:59",
+    "diff": "-23",
+    "points": "4:10",
+    "mark": null
+   },
+   {
+    "rank": 6,
+    "name": "Schwaaner SV IV",
+    "played": 7,
+    "s": 2,
+    "u": 0,
+    "n": 5,
+    "games": "33:64",
+    "diff": "-31",
+    "points": "4:10",
+    "mark": null
+   },
+   {
+    "rank": 7,
+    "name": "Gnoiener SV IV",
+    "played": 7,
+    "s": 1,
+    "u": 0,
+    "n": 6,
+    "games": "38:62",
+    "diff": "-24",
+    "points": "2:12",
+    "mark": null
+   },
+   {
+    "rank": 8,
+    "name": "KSG Lalendorf/Wattmannshagen V",
+    "played": 7,
+    "s": 1,
+    "u": 0,
+    "n": 6,
+    "games": "40:68",
+    "diff": "-28",
+    "points": "2:12",
+    "mark": null
+   }
+  ]
+ },
+ "U19": {
+  "own": "Güstrower SC",
+  "rows": [
+   {
+    "rank": 1,
+    "name": "Post SV Wismar",
+    "played": 4,
+    "s": 2,
+    "u": 2,
+    "n": 0,
+    "games": "25:15",
+    "diff": "+10",
+    "points": "6:2",
+    "mark": null
+   },
+   {
+    "rank": 2,
+    "name": "Güstrower SC",
+    "played": 4,
+    "s": 1,
+    "u": 3,
+    "n": 0,
+    "games": "23:17",
+    "diff": "+6",
+    "points": "5:3",
+    "mark": null
+   },
+   {
+    "rank": 3,
+    "name": "Mecklenburger Stiere Schwerin",
+    "played": 4,
+    "s": 2,
+    "u": 0,
+    "n": 2,
+    "games": "21:19",
+    "diff": "+2",
+    "points": "4:4",
+    "mark": null
+   },
+   {
+    "rank": 4,
+    "name": "TTC Grün-Weiß Waren",
+    "played": 4,
+    "s": 1,
+    "u": 1,
+    "n": 2,
+    "games": "15:25",
+    "diff": "-10",
+    "points": "3:5",
+    "mark": null
+   },
+   {
+    "rank": 5,
+    "name": "SC Parchim",
+    "played": 4,
+    "s": 0,
+    "u": 2,
+    "n": 2,
+    "games": "16:24",
+    "diff": "-8",
+    "points": "2:6",
+    "mark": null
+   },
+   {
+    "rank": null,
+    "name": "DJK-Niels-Stensen SV Schwerin",
+    "withdrawn": true
+   }
+  ]
+ }
+}
