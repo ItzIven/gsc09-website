@@ -1,1 +1,22 @@
-window.GSC_PORTRAITS = {};
+window.GSC_PORTRAITS = {
+ "Christian Peters": "christian-peters",
+ "Erik Kneifel": "erik-kneifel",
+ "Hans-Jürgen Drögmöller": "hans-juergen-droegmoeller",
+ "Hermann Meyer": "hermann-meyer",
+ "Iven Kammin": "iven-kammin",
+ "Johannes Wilkenloh": "johannes-wilkenloh",
+ "Klaus-Peter Lau": "klaus-peter-lau",
+ "Maik Bildhauer": "maik-bildhauer",
+ "Marcel Lau": "marcel-lau",
+ "Marven Kammin": "marven-kammin",
+ "Matthias Hackbarth": "matthias-hackbarth",
+ "Michael Girbig": "michael-girbig",
+ "Michael Stepputat": "michael-stepputat",
+ "Olaf Zimmermann": "olaf-zimmermann",
+ "Stefan Kammin": "stefan-kammin",
+ "Stefan Ruß": "stefan-russ",
+ "Tim Blaffert": "tim-blaffert",
+ "Torsten Batarow": "torsten-batarow",
+ "Torsten Lau": "torsten-lau",
+ "Torsten Reister": "torsten-reister"
+};
