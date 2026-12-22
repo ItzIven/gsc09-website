@@ -51,6 +51,8 @@ V `5. MANNSCHAFT · 3. KREISKLASSE` · U19 `NACHWUCHS · LANDESLIGA JUNGEN 19 WE
 - Ergebnisbild für Instagram (`share.js`): Knopf in jedem Bericht und im Mannschaftsfenster unter „Spiele“. Wird im Browser gezeichnet,
   eigene Fotos werden nicht hochgeladen. U19 ohne Einzelnamen.
 - Mini-Spiel „Ball hochhalten“ (`game.js`, Streifen `#spiel` über dem Training): Bestwert nur im Browser des Spielers.
+- Porträts: freigestellte PNGs (Dateiname = Spielername) mit `python3 scripts/build_portraits.py <Ordner>` aufbereiten.
+  Nur mit Einverständnis der Abgebildeten, bei Minderjährigen der Eltern. Ohne Porträt erscheinen die Initialen.
 - `motion.js`: Ball im Kopfbereich und Einblendungen, bei „Bewegung reduzieren“ abgeschaltet.
 
 ## Weitere Bausteine (extras.js / extras.css)

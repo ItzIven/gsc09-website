@@ -14,6 +14,11 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
+  // Porträts: assets/spieler/liste.js, ohne Bild bleibt alles wie bisher
+  var P = window.GSC_PORTRAITS || {};
+  function portrait(n) { return P[n] ? '<img class="portrait" src="assets/spieler/' + P[n] + '.webp" alt="" loading="lazy" decoding="async">' : ''; }
+  function head(n) { return '<span class="head" aria-hidden="true">' + (P[n] ? '<img src="assets/spieler/' + P[n] + '-kopf.webp" alt="" width="44" height="44" loading="lazy" decoding="async">' : esc(n.split(' ').map(function (w) { return w.charAt(0); }).join('').slice(0, 2))) + '</span>'; }
+
   // Bälle: gefüllt = gewonnen, leer = verloren (älteste links, neueste rechts)
   function balls(form) {
     return '<span class="balls" role="img" aria-label="Letzte ' + form.length + ' Einzel: ' + wins(form) + ' gewonnen">' +
@@ -86,9 +91,9 @@
     var top = hot[0];
     root.innerHTML =
       '<button class="form-lead" data-player="' + esc(top.name) + '"><span class="form-lead__score"><b data-count="' + wins(top.form) + '">' + wins(top.form) + '</b><span>von ' + top.form.length + '<br>Einzeln gewonnen</span></span>' +
-      '<span class="form-lead__name">' + esc(top.name) + '</span><span class="form-lead__team">' + TEAM[top.teams[0]] + '</span>' + balls(top.form) + '</button>' +
+      '<span class="form-lead__name">' + esc(top.name) + '</span><span class="form-lead__team">' + TEAM[top.teams[0]] + '</span>' + balls(top.form) + portrait(top.name) + '</button>' +
       '<ol class="form-list" start="2">' + hot.slice(1).map(function (p, i) {
-        return '<li><button data-player="' + esc(p.name) + '"><span class="pos">' + (i + 2) + '</span><span class="who"><strong>' + esc(p.name) + '</strong><small>' + TEAM[p.teams[0]] + '</small></span>' + balls(p.form) + '<span class="val">' + wins(p.form) + '<small>/' + p.form.length + '</small></span></button></li>';
+        return '<li><button data-player="' + esc(p.name) + '"><span class="pos">' + (i + 2) + '</span>' + head(p.name) + '<span class="who"><strong>' + esc(p.name) + '</strong><small>' + TEAM[p.teams[0]] + '</small></span>' + balls(p.form) + '<span class="val">' + wins(p.form) + '<small>/' + p.form.length + '</small></span></button></li>';
       }).join('') + '</ol>';
   }
   function bar(w, l, max) {
@@ -103,7 +108,7 @@
     var max = Math.max.apply(null, list.map(function (x) { return x.w + x.l; }));
     var shown = singlesAll ? list : list.slice(0, 8);
     $('#singles-list').innerHTML = shown.map(function (x, i) {
-      return '<li><button data-player="' + esc(x.p.name) + '"><span class="pos">' + (i + 1) + '</span><span class="who"><strong>' + esc(x.p.name) + '</strong>' + bar(x.w, x.l, max) + '</span><span class="val">' + x.w + ':' + x.l + '</span></button></li>';
+      return '<li><button data-player="' + esc(x.p.name) + '"><span class="pos">' + (i + 1) + '</span>' + head(x.p.name) + '<span class="who"><strong>' + esc(x.p.name) + '</strong>' + bar(x.w, x.l, max) + '</span><span class="val">' + x.w + ':' + x.l + '</span></button></li>';
     }).join('');
     var more = $('#singles-more');
     more.hidden = list.length <= 8;
@@ -112,7 +117,7 @@
   function doubles() {
     var max = Math.max.apply(null, S.doubles.map(function (d) { return d.w + d.l; }));
     $('#doubles-list').innerHTML = S.doubles.slice(0, 6).map(function (d, i) {
-      return '<li><div><span class="pos">' + (i + 1) + '</span><span class="who"><strong>' + d.names.map(esc).join(' <span class="amp">&amp;</span> ') + '</strong>' + bar(d.w, d.l, max) + '</span><span class="val">' + d.w + ':' + d.l + '</span></div></li>';
+      return '<li><div><span class="pos">' + (i + 1) + '</span><span class="heads">' + d.names.map(head).join('') + '</span><span class="who"><strong>' + d.names.map(esc).join(' <span class="amp">&amp;</span> ') + '</strong>' + bar(d.w, d.l, max) + '</span><span class="val">' + d.w + ':' + d.l + '</span></div></li>';
     }).join('');
   }
   function records() {
@@ -161,7 +166,7 @@
     var p = player(name); if (!p) return;
     var n = p.w + p.l, stat = function (v, l) { return '<div><dt>' + l + '</dt><dd>' + v + '</dd></div>'; };
     show('<p class="eyebrow">' + p.teams.map(function (t) { return TEAM[t]; }).join(' · ') + '</p><h2 id="dialog-title">' + esc(p.name) + '</h2>' +
-      '<div class="profile-top"><b>' + p.w + ':' + p.l + '</b><span>Einzel in der Saison ' + esc(D.season) + '<br>' + Math.round(p.w / n * 100) + ' % gewonnen</span></div>' +
+      '<div class="profile-top' + (P[p.name] ? ' has-portrait' : '') + '"><b>' + p.w + ':' + p.l + '</b><span>Einzel in der Saison ' + esc(D.season) + '<br>' + Math.round(p.w / n * 100) + ' % gewonnen</span>' + portrait(p.name) + '</div>' +
       '<h3 class="roster-heading">Form · letzte ' + p.form.length + ' Einzel</h3>' + balls(p.form) +
       (n > 3 ? '<h3 class="roster-heading">Saisonverlauf · Siege minus Niederlagen</h3>' + curve(p.games) : '') +
       '<dl class="profile-stats">' + stat(p.sw + ':' + p.sl, 'Sätze') + stat(p.fw + ':' + p.fl, 'Fünfsatzspiele') + stat(p.best, 'Beste Siegesserie') + stat(p.back, '0:2 gedreht') + '</dl>' +
@@ -191,7 +196,7 @@
     if (S.teams[id] && stats) stats.insertAdjacentHTML('beforeend', teamForm(id));
     var ps = S.players.filter(function (p) { return p.byTeam[id]; }).sort(function (a, b) { return b.byTeam[id][0] - a.byTeam[id][0] || a.byTeam[id][1] - b.byTeam[id][1]; });
     var tabs = [['Tabelle', table(id)],
-      ['Spieler', ps.length ? '<ul class="plain-list">' + ps.map(function (p) { return '<li><button data-player="' + esc(p.name) + '">' + esc(p.name) + '</button><b>' + p.byTeam[id].join(':') + '</b></li>'; }).join('') + '</ul><p class="source-note">Einzelbilanz in dieser Mannschaft. Name antippen für das Profil.</p>' : ''],
+      ['Spieler', ps.length ? '<ul class="plain-list">' + ps.map(function (p) { return '<li><button data-player="' + esc(p.name) + '">' + head(p.name) + '<span>' + esc(p.name) + '</span></button><b>' + p.byTeam[id].join(':') + '</b></li>'; }).join('') + '</ul><p class="source-note">Einzelbilanz in dieser Mannschaft. Name antippen für das Profil.</p>' : ''],
       ['Spiele', nextGame(id) + ((S.teams[id] || []).length ? '<h3 class="roster-heading">Ergebnisse</h3><ul class="plain-list">' + S.teams[id].slice().reverse().map(function (g) { return '<li><span><time datetime="' + g.d + '">' + day(g.d) + '</time> ' + (g.home ? 'gegen ' : 'bei ') + esc(g.opp) + '</span><span class="wdl">' + shareBtn(g.m) + '<b>' + esc(g.score) + '</b><i class="' + g.r + '"><span class="sr-only">' + RES[g.r] + '</span><span aria-hidden="true">' + g.r + '</span></i></span></li>'; }).join('') + '</ul><p class="source-note">Ergebnisse in der Form Heim:Gast.</p>' : '')],
       ['Aufstellung', null]].filter(function (t) { return t[1] !== ''; });
     var bar = document.createElement('div'); bar.className = 'dialog-tabs'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Ansicht');
